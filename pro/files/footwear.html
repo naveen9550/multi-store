@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footwear</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>FOOTWEARS</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Crocs">
+             
+            <img src="https://assets.ajio.com/medias/sys_master/root/20231011/rwHY/6526bd32afa4cf41f53c2d00/-473Wx593H-469550351-grey-MODEL.jpg" alt="Crocs" width = "300" height="200"> 
+            <h3>Crocs</h3>
+            <p>₹1500</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <input type="number" id="size" value="8" min="5" max="12">
+            </div>
+            <button onclick="addToCart('Crocs', 'https://assets.ajio.com/medias/sys_master/root/20231011/rwHY/6526bd32afa4cf41f53c2d00/-473Wx593H-469550351-grey-MODEL.jpg',
+            1500)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Crocs" style="display: none;">
+                <button onclick="decreaseQuantity('Crocs', 1500)">-</button>
+                <span id="quantity-Crocs">0</span>
+                <button onclick="increaseQuantity('Crocs', 1500)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Flop-Flip">
+             
+            <img src="https://assets.ajio.com/medias/sys_master/root/20231215/MJWN/657b5d14afa4cf41f5d2bb48/-473Wx593H-466887903-beige-MODEL.jpg" alt="Flop-Flip" width = "300" height="200"> 
+            <h3>Flop-Flip</h3>
+            <p>₹799</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <input type="number" id="size" value="8" min="5" max="12">
+            </div>
+            <button onclick="addToCart('Flop-Flip', 'https://assets.ajio.com/medias/sys_master/root/20231215/MJWN/657b5d14afa4cf41f5d2bb48/-473Wx593H-466887903-beige-MODEL.jpg',
+            799)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Flop-Flip" style="display: none;">
+                <button onclick="decreaseQuantity('Flop-Flip', 799)">-</button>
+                <span id="quantity-Flop-Flip">0</span>
+                <button onclick="increaseQuantity('Flop-Flip', 799)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Sports Shoes">
+             
+            <img src="https://www.ajantashoes.com/pub/media/catalog/product/cache/0ee050c3ffc3555709b9bb6062f4d7e9/e/g/eg1001.jpg" alt="Sports Shoes" width = "300" height="200"> 
+            <h3>Sports Shoes</h3>
+            <p>₹500</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <input type="number" id="size" value="8" min="5" max="12">
+            </div>
+            <button onclick="addToCart('Sports Shoes', 'https://www.ajantashoes.com/pub/media/catalog/product/cache/0ee050c3ffc3555709b9bb6062f4d7e9/e/g/eg1001.jpg',
+            500)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Sports Shoes" style="display: none;">
+                <button onclick="decreaseQuantity('Sports Shoes', 500)">-</button>
+                <span id="quantity-Sports Shoes">0</span>
+                <button onclick="increaseQuantity('Sports Shoes', 500)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Formals">
+             
+            <img src="https://assets.ajio.com/medias/sys_master/root/20240717/kVuL/669716af1d763220facecfef/-473Wx593H-462268764-brown-MODEL.jpg" alt="Formals" width = "300" height="200"> 
+            <h3>Formals</h3>
+            <p>₹300</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <input type="number" id="size" value="8" min="5" max="12">
+            </div>
+            <button onclick="addToCart('Formals', 'https://assets.ajio.com/medias/sys_master/root/20240717/kVuL/669716af1d763220facecfef/-473Wx593H-462268764-brown-MODEL.jpg',
+            300)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Formals" style="display: none;">
+                <button onclick="decreaseQuantity('Formals', 300)">-</button>
+                <span id="quantity-Formals">0</span>
+                <button onclick="increaseQuantity('Formals', 300)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Sparx Sandals">
+             
+            <img src="https://assets.ajio.com/medias/sys_master/root/20241004/Zcfi/66ffab58260f9c41e8534fea/-473Wx593H-467301652-black-MODEL.jpg" alt="Sparx Sandals" width = "300" height="200"> 
+            <h3>Sparx Sandals</h3>
+            <p>₹899</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <input type="number" id="size" value="8" min="5" max="12">
+            </div>
+            <button onclick="addToCart('Sparx Sandals', 'https://assets.ajio.com/medias/sys_master/root/20241004/Zcfi/66ffab58260f9c41e8534fea/-473Wx593H-467301652-black-MODEL.jpg',
+            899)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Sparx Sandals" style="display: none;">
+                <button onclick="decreaseQuantity('Sparx Sandals', 899)">-</button>
+                <span id="quantity-Sparx Sandals">0</span>
+                <button onclick="increaseQuantity('Sparx Sandals', 899)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="US-polo">
+             
+            <img src="https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/18153752/2023/8/28/e51c6834-261e-4aa6-a7ae-25aaffea092a1693220280430-US-Polo-Assn-Men-White-CAPRON-20-Sneakers-401693220280317-7.jpg" alt="US-polo" width = "300" height="200"> 
+            <h3>US-polo</h3>
+            <p>₹2999</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <input type="number" id="size" value="8" min="5" max="12">
+            </div>
+            <button onclick="addToCart('US-polo', 'https://assets.myntassets.com/h_1440,q_100,w_1080/v1/assets/images/18153752/2023/8/28/e51c6834-261e-4aa6-a7ae-25aaffea092a1693220280430-US-Polo-Assn-Men-White-CAPRON-20-Sneakers-401693220280317-7.jpg',
+            2999)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-US-polo" style="display: none;">
+                <button onclick="decreaseQuantity('US-polo', 2999)">-</button>
+                <span id="quantity-US-polo">0</span>
+                <button onclick="increaseQuantity('US-polo', 2999)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Bathroom-Slippers">
+             
+            <img src="https://5.imimg.com/data5/ANDROID/Default/2021/4/DT/RR/NN/85032833/product-jpeg.jpg" alt="Bathroom-Slippers" width = "300" height="200"> 
+            <h3>Bathroom-Slippers</h3>
+            <p>₹30</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <input type="number" id="size" value="8" min="5" max="12">
+            </div>
+            <button onclick="addToCart('Bathroom-Slippers', 'https://5.imimg.com/data5/ANDROID/Default/2021/4/DT/RR/NN/85032833/product-jpeg.jpg',
+            30)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Bathroom-Slippers" style="display: none;">
+                <button onclick="decreaseQuantity('Bathroom-Slippers', 30)">-</button>
+                <span id="quantity-Bathroom-Slippers">0</span>
+                <button onclick="increaseQuantity('Bathroom-Slippers', 30)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Slippers">
+             
+            <img src="https://assets.ajio.com/medias/sys_master/root/20230621/2K1T/64929b2242f9e729d76aaa47/-473Wx593H-464303186-brown-MODEL.jpg" alt="Slippers" width = "300" height="200"> 
+            <h3>Slippers</h3>
+            <p>₹585</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <input type="number" id="size" value="8" min="5" max="12">
+            </div>
+            <button onclick="addToCart('Slippers', 'https://assets.ajio.com/medias/sys_master/root/20230621/2K1T/64929b2242f9e729d76aaa47/-473Wx593H-464303186-brown-MODEL.jpg',
+            585)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Slippers" style="display: none;">
+                <button onclick="decreaseQuantity('Slippers', 585)">-</button>
+                <span id="quantity-Slippers">0</span>
+                <button onclick="increaseQuantity('Slippers', 585)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Solapur Slippers">
+             
+            <img src="https://m.media-amazon.com/images/I/81aWEzR4o6L._AC_UY300_.jpg" alt="Solapur Slippers" width = "300" height="200"> 
+            <h3>Solapur Slippers</h3>
+            <p>₹599</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <input type="number" id="size" value="8" min="5" max="12">
+            </div>
+            <button onclick="addToCart('Solapur Slippers', 'https://m.media-amazon.com/images/I/81aWEzR4o6L._AC_UY300_.jpg',
+            599)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Solapur Slippers" style="display: none;">
+                <button onclick="decreaseQuantity('Solapur Slippers', 599)">-</button>
+                <span id="quantity-Solapur Slippers">0</span>
+                <button onclick="increaseQuantity('Solapur Slippers', 599)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="High Heels">
+             
+            <img src="https://www.advocate.georgeadvocates.com/wp-content/uploads/2015/11/red-high-heels.jpg" alt="High Heels" width = "300" height="200"> 
+            <h3>High Heels</h3>
+            <p>₹3000</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <input type="number" id="size" value="8" min="5" max="12">
+            </div>
+            <button onclick="addToCart('High Heels', 'https://www.advocate.georgeadvocates.com/wp-content/uploads/2015/11/red-high-heels.jpg',
+            3000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-High Heels" style="display: none;">
+                <button onclick="decreaseQuantity('High Heels', 3000)">-</button>
+                <span id="quantity-High Heels">0</span>
+                <button onclick="increaseQuantity('High Heels', 3000)">+</button>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            let sizeMin = document.getElementById('sizeMin').value;
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'fooods.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

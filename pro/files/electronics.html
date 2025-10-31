@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>ELECTRONICS</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Tablet">
+             
+            <img src="https://cdn.britannica.com/89/136089-050-BFA56CE2/iPad-2010.jpg" alt="Tablet" width = "300" height="200"> 
+            <h3>Tablet</h3>
+            <p>₹25000</p>
+            <button onclick="addToCart('Tablet', 'https://cdn.britannica.com/89/136089-050-BFA56CE2/iPad-2010.jpg',
+            25000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Tablet" style="display: none;">
+                <button onclick="decreaseQuantity('Tablet', 25000)">-</button>
+                <span id="quantity-Tablet">0</span>
+                <button onclick="increaseQuantity('Tablet', 25000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Smartwatch">
+             
+            <img src="https://tmbelectronics.in/wp-content/uploads/2024/09/1-Front-1.jpg" alt="Smartwatch" width = "300" height="200"> 
+            <h3>Smartwatch</h3>
+            <p>₹5000</p>
+            <button onclick="addToCart('Smartwatch', 'https://tmbelectronics.in/wp-content/uploads/2024/09/1-Front-1.jpg',
+            5000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Smartwatch" style="display: none;">
+                <button onclick="decreaseQuantity('Smartwatch', 5000)">-</button>
+                <span id="quantity-Smartwatch">0</span>
+                <button onclick="increaseQuantity('Smartwatch', 5000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Wireless Earbuds">
+             
+            <img src="https://5.imimg.com/data5/SELLER/Default/2024/3/398833534/MF/PH/LL/10698546/noise-wireless-earbuds-500x500.jpg" alt="Wireless Earbuds" width = "300" height="200"> 
+            <h3>Wireless Earbuds</h3>
+            <p>₹950</p>
+            <button onclick="addToCart('Wireless Earbuds', 'https://5.imimg.com/data5/SELLER/Default/2024/3/398833534/MF/PH/LL/10698546/noise-wireless-earbuds-500x500.jpg',
+            950)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Wireless Earbuds" style="display: none;">
+                <button onclick="decreaseQuantity('Wireless Earbuds', 950)">-</button>
+                <span id="quantity-Wireless Earbuds">0</span>
+                <button onclick="increaseQuantity('Wireless Earbuds', 950)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="SmartTV">
+             
+            <img src="https://4.imimg.com/data4/OP/VT/MY-11969384/electric-led-tv.jpg" alt="SmartTV" width = "300" height="200"> 
+            <h3>SmartTV</h3>
+            <p>₹10000</p>
+            <button onclick="addToCart('SmartTV', 'https://4.imimg.com/data4/OP/VT/MY-11969384/electric-led-tv.jpg',
+            10000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-SmartTV" style="display: none;">
+                <button onclick="decreaseQuantity('SmartTV', 10000)">-</button>
+                <span id="quantity-SmartTV">0</span>
+                <button onclick="increaseQuantity('SmartTV', 10000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="E-Reader">
+             
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Amazon_Kindle_3.JPG" alt="E-Reader" width = "300" height="200"> 
+            <h3>E-Reader</h3>
+            <p>₹10000</p>
+            <button onclick="addToCart('E-Reader', 'https://upload.wikimedia.org/wikipedia/commons/0/00/Amazon_Kindle_3.JPG',
+            10000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-E-Reader" style="display: none;">
+                <button onclick="decreaseQuantity('E-Reader', 10000)">-</button>
+                <span id="quantity-E-Reader">0</span>
+                <button onclick="increaseQuantity('E-Reader', 10000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Drone">
+             
+            <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSDgN1hH8BwIX3XtMuvdyKeFJpCAKRIKb3L4q88C7tndsey9NWuWsTOejsIYfPeJsxrUe8T3f4ZBSlODuiWsr9l3M1QDQJnuX7Qt8dDDT9rbJVR40JeS3k7wg&usqp=CAE" alt="Drone" width = "300" height="200"> 
+            <h3>Drone</h3>
+            <p>₹5000</p>
+            <button onclick="addToCart('Drone', 'https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSDgN1hH8BwIX3XtMuvdyKeFJpCAKRIKb3L4q88C7tndsey9NWuWsTOejsIYfPeJsxrUe8T3f4ZBSlODuiWsr9l3M1QDQJnuX7Qt8dDDT9rbJVR40JeS3k7wg&usqp=CAE',
+            5000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Drone" style="display: none;">
+                <button onclick="decreaseQuantity('Drone', 5000)">-</button>
+                <span id="quantity-Drone">0</span>
+                <button onclick="increaseQuantity('Drone', 5000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Fitness Tracker">
+             
+            <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQlcureweaR5EQiI7Yj6oRjY44gkRHMGDdQQnLiTH_9-xuo_Hzvm8LDscvCuv4GtNglZUq_MFKk-thf_3M_o5oslDFiAlhTXdN6ug2xZVFN2DoTxbYzu5vo&usqp=CAE" alt="Fitness Tracker" width = "300" height="200"> 
+            <h3>Fitness Tracker</h3>
+            <p>₹1000</p>
+            <button onclick="addToCart('Fitness Tracker', 'https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQlcureweaR5EQiI7Yj6oRjY44gkRHMGDdQQnLiTH_9-xuo_Hzvm8LDscvCuv4GtNglZUq_MFKk-thf_3M_o5oslDFiAlhTXdN6ug2xZVFN2DoTxbYzu5vo&usqp=CAE',
+            1000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Fitness Tracker" style="display: none;">
+                <button onclick="decreaseQuantity('Fitness Tracker', 1000)">-</button>
+                <span id="quantity-Fitness Tracker">0</span>
+                <button onclick="increaseQuantity('Fitness Tracker', 1000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Instant Camera">
+             
+            <img src="https://cdn.thewirecutter.com/wp-content/media/2023/10/instantcameras-2048px-02039.jpg" alt="Instant Camera" width = "300" height="200"> 
+            <h3>Instant Camera</h3>
+            <p>₹5000</p>
+            <button onclick="addToCart('Instant Camera', 'https://cdn.thewirecutter.com/wp-content/media/2023/10/instantcameras-2048px-02039.jpg',
+            5000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Instant Camera" style="display: none;">
+                <button onclick="decreaseQuantity('Instant Camera', 5000)">-</button>
+                <span id="quantity-Instant Camera">0</span>
+                <button onclick="increaseQuantity('Instant Camera', 5000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Smartphone">
+             
+            <img src="https://www.khoslaonline.com/wp-content/uploads/2023/06/ONE-PLUS-NORD-CE-2-LITE-5G-BLUE-TIDE-6GB128GB.png" alt="Smartphone" width = "300" height="200"> 
+            <h3>Smartphone</h3>
+            <p>₹17,999</p>
+            <button onclick="addToCart('Smartphone', 'https://www.khoslaonline.com/wp-content/uploads/2023/06/ONE-PLUS-NORD-CE-2-LITE-5G-BLUE-TIDE-6GB128GB.png',
+            17,999)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Smartphone" style="display: none;">
+                <button onclick="decreaseQuantity('Smartphone', 17,999)">-</button>
+                <span id="quantity-Smartphone">0</span>
+                <button onclick="increaseQuantity('Smartphone', 17,999)">+</button>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

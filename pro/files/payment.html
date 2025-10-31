@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Page</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+
+    <main>
+        <h1>Payment Options</h1>
+
+        <!-- Order Section displaying total price -->
+        <section id="order-section">
+            <h2>Your Order</h2>
+            <p>Total Price: <strong>₹<span id="order-total">0</span></strong></p>
+        </section>
+
+        <form id="payment-form">
+            <div class="payment-methods">
+                <label>
+                    <input type="radio" name="payment-method" value="credit-card" checked>
+                    Credit/Debit Card
+                </label>
+                <label>
+                    <input type="radio" name="payment-method" value="paypal">
+                    PayPal
+                </label>
+                <label>
+                    <input type="radio" name="payment-method" value="bank-transfer">
+                    Bank Transfer
+                </label>
+                <label>
+                    <input type="radio" name="payment-method" value="upi">
+                    UPI
+                </label>
+            </div>
+
+            <div id="payment-details" class="payment-details">
+                <!-- Relevant payment details form will be displayed here -->
+            </div>
+
+            <button type="button" id="pay-now-button">Pay Now</button>
+        </form>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Retrieve total price from local storage
+            const orderTotal = localStorage.getItem('totalPrice') || 0; // Default to 0 if not set
+            document.getElementById('order-total').textContent = orderTotal; // Display total price
+
+            const paymentForm = document.getElementById('payment-form');
+            const paymentDetails = document.getElementById('payment-details');
+            const payNowButton = document.getElementById('pay-now-button');
+
+            // Initial display of Credit Card form
+            displayPaymentForm('credit-card');
+
+            // Change form dynamically based on selected payment method
+            paymentForm.addEventListener('change', function(e) {
+                if (e.target.name === 'payment-method') {
+                    displayPaymentForm(e.target.value);
+                }
+            });
+
+            // Function to display relevant payment form based on selection
+            function displayPaymentForm(method) {
+                let formHtml = '';
+
+                switch (method) {
+                    case 'credit-card':
+                        formHtml = `
+                            <h3>Credit/Debit Card Details</h3>
+                            <label for="card-number">Card Number:</label>
+                            <input type="text" id="card-number" placeholder="1234 5678 9012 3456" required>
+                            <label for="expiry-date">Expiry Date:</label>
+                            <input type="text" id="expiry-date" placeholder="MM/YY" required>
+                            <label for="cvv">CVV:</label>
+                            <input type="password" id="cvv" placeholder="***" required>
+                        `;
+                        enablePayNowButton(true);
+                        break;
+
+                    case 'paypal':
+                        formHtml = `
+                            <h3>PayPal Details</h3>
+                            <label for="paypal-email">PayPal Email:</label>
+                            <input type="email" id="paypal-email" placeholder="your-email@example.com" required>
+                        `;
+                        enablePayNowButton(true);
+                        break;
+
+                    case 'bank-transfer':
+                        formHtml = `
+                            <h3>Bank Transfer Details</h3>
+                            <label for="account-number">Account Number:</label>
+                            <input type="text" id="account-number" placeholder="Your Account Number" required>
+                            <label for="ifsc-code">IFSC Code:</label>
+                            <input type="text" id="ifsc-code" placeholder="Your Bank's IFSC Code" required>
+                        `;
+                        enablePayNowButton(true);
+                        break;
+
+                    case 'upi':
+                        formHtml = `
+                            <h3>UPI Payment</h3>
+                            <label for="upi-id">UPI ID:</label>
+                            <input type="text" id="upi-id" placeholder="your-upi-id@bank" required>
+                            <p class="upi-notice">*Note: UPI payments are currently disabled. You can scan the QR code below for manual payment.</p>
+                            <button type="button" id="show-scanner">Show Scanner</button>
+                            <div id="upi-qr-scanner" class="upi-qr-scanner" style="display:none;">
+                                <h4>Scan QR Code</h4>
+                                <img src="upi-qr.jpg" alt="UPI QR Code" width="200" height="200">
+                                <p>Use any UPI app to scan the code.</p>
+                                <button type="button" id="paid-button">Paid</button> <!-- Paid Button -->
+                            </div>
+                        `;
+                        enablePayNowButton(false); // Disable payment button for UPI until manual confirmation
+                        break;
+
+                    default:
+                        formHtml = '';
+                }
+
+                paymentDetails.innerHTML = formHtml;
+
+                // Attach event listener for the UPI scanner button
+                if (method === 'upi') {
+                    const showScannerButton = document.getElementById('show-scanner');
+                    const upiQrScanner = document.getElementById('upi-qr-scanner');
+                    const paidButton = document.getElementById('paid-button');
+
+                    showScannerButton.addEventListener('click', function() {
+                        upiQrScanner.style.display = 'block';
+                    });
+
+                    paidButton.addEventListener('click', function() {
+                        alert('UPI payment confirmed!');
+                        recordOrder(); // Record the order before redirection
+                        window.location.href = 'order-confirmation.html'; // Redirect to confirmation page
+                    });
+                }
+            }
+
+            // Function to enable or disable the Pay Now button
+            function enablePayNowButton(isEnabled) {
+                payNowButton.disabled = !isEnabled;
+            }
+
+            // Handle payment action on button click
+            payNowButton.addEventListener('click', function() {
+                alert('Payment successful!');
+                recordOrder(); // Record the order before redirection
+                window.location.href = 'order-confirmation.html'; // Redirect to confirmation page
+            });
+
+            // Function to record order history
+            function recordOrder() {
+                const cart = JSON.parse(localStorage.getItem('cart')) || [];
+                const totalPrice = localStorage.getItem('totalPrice') || 0;
+                const orderDate = new Date().toLocaleString(); // Current date and time
+
+                // Create order object
+                const order = {
+                    date: orderDate,
+                    items: cart,
+                    total: totalPrice
+                };
+
+                // Get existing orders from local storage or create an empty array
+                const orders = JSON.parse(localStorage.getItem('orderHistory')) || [];
+                orders.push(order); // Add the new order
+
+                // Save the updated orders back to local storage
+                localStorage.setItem('orderHistory', JSON.stringify(orders));
+            }
+        });
+    </script>
+</body>
+</html>

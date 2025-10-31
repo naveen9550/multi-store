@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruits</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>Fruits</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Apple">
+            <img src="https://www.yates.com.au/media/plants/fruit-and-citrus/pr-tn-fruit-apple.jpg" alt="Apple" width = "300" height="200">
+            <h3>Apple</h3>
+            <p>₹100/kg</p>
+            <button onclick="addToCart('Apple', 'https://www.yates.com.au/media/plants/fruit-and-citrus/pr-tn-fruit-apple.jpg',
+             100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Apple" style="display: none;">
+                <button onclick="decreaseQuantity('Apple', 100)">-</button>
+                <span id="quantity-Apple">0</span>
+                <button onclick="increaseQuantity('Apple', 100)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Banana">
+            <img src="https://mana.md/wp-content/uploads/2021/11/banana-1025109_1280.jpg" alt="Banana" width = "300" height="200">
+            <h3>Banana</h3>
+            <p>₹40/dozen</p>
+            <button onclick="addToCart('Banana', 'https://mana.md/wp-content/uploads/2021/11/banana-1025109_1280.jpg',
+             40)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Banana" style="display: none;">
+                <button onclick="decreaseQuantity('Banana', 40)">-</button>
+                <span id="quantity-Banana">0</span>
+                <button onclick="increaseQuantity('Banana', 40)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Grapes">
+            <img src="https://smartyield.in/wp-content/uploads/2021/06/Green-grape.png" alt="Grapes" width = "300" height="200">
+            <h3>Grapes</h3>
+            <p>₹60/kg</p>
+            <button onclick="addToCart('Grapes', 'https://smartyield.in/wp-content/uploads/2021/06/Green-grape.png',
+             60)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Grapes" style="display: none;">
+                <button onclick="decreaseQuantity('Grapes', 60)">-</button>
+                <span id="quantity-Grapes">0</span>
+                <button onclick="increaseQuantity('Grapes', 60)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Orange">
+            <img src="https://www.shutterstock.com/shutterstock/photos/543103645/display_1500/stock-photo-orang-fruit-isolate-orange-with-leaves-isolated-on-white-543103645.jpg" alt="Orange" width = "300" height="200">
+            <h3>Orange</h3>
+            <p>₹80/kg</p>
+            <button onclick="addToCart('Orange', 'https://www.shutterstock.com/shutterstock/photos/543103645/display_1500/stock-photo-orang-fruit-isolate-orange-with-leaves-isolated-on-white-543103645.jpg',
+             80)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Orange" style="display: none;">
+                <button onclick="decreaseQuantity('Orange', 80)">-</button>
+                <span id="quantity-Orange">0</span>
+                <button onclick="increaseQuantity('Orange', 80)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Kiwi">
+            <img src="https://images.immediate.co.uk/production/volatile/sites/30/2019/06/kiwi-aedbdbf.jpg?quality=90&resize=556,505" alt="Kiwi" width = "300" height="200">
+            <h3>Kiwi</h3>
+            <p>₹200/kg</p>
+            <button onclick="addToCart('Kiwi', 'https://images.immediate.co.uk/production/volatile/sites/30/2019/06/kiwi-aedbdbf.jpg?quality=90&resize=556,505',
+             200)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Kiwi" style="display: none;">
+                <button onclick="decreaseQuantity('Kiwi', 200)">-</button>
+                <span id="quantity-Kiwi">0</span>
+                <button onclick="increaseQuantity('Kiwi', 200)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Muskmelon">
+            <img src="https://www.shutterstock.com/image-photo/orange-melon-on-blurred-greenery-260nw-2383774553.jpg" alt="Muskmelon" width = "300" height="200">
+            <h3>Muskmelon</h3>
+            <p>₹40/per 1</p>
+            <button onclick="addToCart('Muskmelon', 'https://www.shutterstock.com/image-photo/orange-melon-on-blurred-greenery-260nw-2383774553.jpg',
+             40)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Muskmelon" style="display: none;">
+                <button onclick="decreaseQuantity('Muskmelon', 40)">-</button>
+                <span id="quantity-Muskmelon">0</span>
+                <button onclick="increaseQuantity('Muskmelon', 40)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Dragon friuts">
+            <img src="https://www.allrecipes.com/thmb/cC0hiL8z07nN38A2bykowB_mtRI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-514074395_TaynaPanova-2000-011c1913e0b241628ef818431f8588b1.jpg" alt="Dragon friuts" width = "300" height="200">
+            <h3>Dragon friuts</h3>
+            <p>₹60/piece</p>
+            <button onclick="addToCart('Dragon friuts', 'https://www.allrecipes.com/thmb/cC0hiL8z07nN38A2bykowB_mtRI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-514074395_TaynaPanova-2000-011c1913e0b241628ef818431f8588b1.jpg',
+             60)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Dragon friuts" style="display: none;">
+                <button onclick="decreaseQuantity('Dragon friuts', 60)">-</button>
+                <span id="quantity-Dragon friuts">0</span>
+                <button onclick="increaseQuantity('Dragon friuts', 60)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Jack fruit">
+            <img src="https://assets.clevelandclinic.org/transform/83980869-7c2c-4978-9458-91168f785166/eatJackfruit-823672534-770x533-1_jpg" alt="Jack fruit" width = "300" height="200">
+            <h3>Jack fruit</h3>
+            <p>₹80/kg</p>
+            <button onclick="addToCart('Jack fruit', 'https://assets.clevelandclinic.org/transform/83980869-7c2c-4978-9458-91168f785166/eatJackfruit-823672534-770x533-1_jpg',
+             80)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Jack fruit" style="display: none;">
+                <button onclick="decreaseQuantity('Jack fruit', 80)">-</button>
+                <span id="quantity-Jack fruit">0</span>
+                <button onclick="increaseQuantity('Jack fruit', 80)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Blueberry">
+            <img src="https://images.unsplash.com/photo-1498557850523-fd3d118b962e?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Ymx1ZWJlcnJpZXN8ZW58MHx8MHx8fDA%3D" alt="Blueberry" width = "300" height="200">
+            <h3>Blueberry</h3>
+            <p>₹100/kg</p>
+            <button onclick="addToCart('Blueberry', 'https://images.unsplash.com/photo-1498557850523-fd3d118b962e?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Ymx1ZWJlcnJpZXN8ZW58MHx8MHx8fDA%3D',
+             100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Blueberry" style="display: none;">
+                <button onclick="decreaseQuantity('Blueberry', 100)">-</button>
+                <span id="quantity-Blueberry">0</span>
+                <button onclick="increaseQuantity('Blueberry', 100)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Cherry">
+            <img src="https://healthwire.pk/wp-content/uploads/2022/07/benefits-of-cherry.jpg" alt="Cherry" width = "300" height="200">
+            <h3>Cherry</h3>
+            <p>₹40/dozen</p>
+            <button onclick="addToCart('Cherry', 'https://healthwire.pk/wp-content/uploads/2022/07/benefits-of-cherry.jpg',
+             40)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Cherry" style="display: none;">
+                <button onclick="decreaseQuantity('Cherry', 40)">-</button>
+                <span id="quantity-Cherry">0</span>
+                <button onclick="increaseQuantity('Cherry', 40)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Papaya">
+            <img src="https://media.istockphoto.com/id/864053288/photo/whole-and-half-of-ripe-papaya-fruit-with-seeds-isolated-on-white-background.jpg?s=612x612&w=0&k=20&c=hJ5DpNTt0oKjZMIHYV6gUHTntB2zIs_78dPKiuDUXgE=" alt="Papaya" width = "300" height="200">
+            <h3>Papaya</h3>
+            <p>₹60/1piece</p>
+            <button onclick="addToCart('Papaya', 'https://media.istockphoto.com/id/864053288/photo/whole-and-half-of-ripe-papaya-fruit-with-seeds-isolated-on-white-background.jpg?s=612x612&w=0&k=20&c=hJ5DpNTt0oKjZMIHYV6gUHTntB2zIs_78dPKiuDUXgE=',
+             60)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Papaya" style="display: none;">
+                <button onclick="decreaseQuantity('Papaya', 60)">-</button>
+                <span id="quantity-Papaya">0</span>
+                <button onclick="increaseQuantity('Papaya', 60)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Raspberry">
+            <img src="https://cdn.britannica.com/11/188711-050-8776EA7B/blueberries-strawberries-blackberries-raspberries-scientists.jpg" alt="Raspberry" width = "300" height="200">
+            <h3>Raspberry</h3>
+            <p>₹80/kg</p>
+            <button onclick="addToCart('Raspberry', 'https://cdn.britannica.com/11/188711-050-8776EA7B/blueberries-strawberries-blackberries-raspberries-scientists.jpg',
+             80)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Raspberry" style="display: none;">
+                <button onclick="decreaseQuantity('Raspberry', 80)">-</button>
+                <span id="quantity-Raspberry">0</span>
+                <button onclick="increaseQuantity('Raspberry', 80)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Strawberry">
+            <img src="https://curioustimes.in/wp-content/uploads/2024/07/The-strawberry-fruit-has-its-seeds-on-the-outside.jpg" alt="Strwaberry" width = "300" height="200">
+            <h3>Strawberry</h3>
+            <p>₹100/kg</p>
+            <button onclick="addToCart('Strawberry', 'https://curioustimes.in/wp-content/uploads/2024/07/The-strawberry-fruit-has-its-seeds-on-the-outside.jpg',
+             100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Strawberry" style="display: none;">
+                <button onclick="decreaseQuantity('Strawberry', 100)">-</button>
+                <span id="quantity-Strawberry">0</span>
+                <button onclick="increaseQuantity('Strawberry', 100)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Lemons">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5d3wY0TUMLJg_XVXYwHtahtCax6jfcaM1pw&s" alt="Lemons" width = "300" height="200">
+            <h3>Lemons</h3>
+            <p>₹40/kg</p>
+            <button onclick="addToCart('Lemons', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5d3wY0TUMLJg_XVXYwHtahtCax6jfcaM1pw&s',
+             40)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Lemons" style="display: none;">
+                <button onclick="decreaseQuantity('Lemons', 40)">-</button>
+                <span id="quantity-Lemons">0</span>
+                <button onclick="increaseQuantity('Lemons', 40)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Mango">
+            <img src="https://ichef.bbci.co.uk/images/ic/1040x1040/p06hk0h6.jpg" alt="Mango" width = "300" height="200">
+            <h3>Mango</h3>
+            <p>₹60/kg</p>
+            <button onclick="addToCart('Mango', 'https://ichef.bbci.co.uk/images/ic/1040x1040/p06hk0h6.jpg',
+             60)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Mango" style="display: none;">
+                <button onclick="decreaseQuantity('Mango', 60)">-</button>
+                <span id="quantity-Mango">0</span>
+                <button onclick="increaseQuantity('Mango', 60)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Watermelon">
+            <img src="https://images7.alphacoders.com/321/thumb-1920-321664.jpg" alt="Watermelon" width = "300" height="200">
+            <h3>Watermelon</h3>
+            <p>₹80/kg</p>
+            <button onclick="addToCart('Watermelon', 'https://images7.alphacoders.com/321/thumb-1920-321664.jpg',
+             80)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Watermelon" style="display: none;">
+                <button onclick="decreaseQuantity('Watermelon', 80)">-</button>
+                <span id="quantity-Watermelon">0</span>
+                <button onclick="increaseQuantity('Watermelon', 80)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Guava">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw94w3_n5mw3hZu6cC9xx-u4B5M75v6zJMRg&s" alt="Guava" width = "300" height="200">
+            <h3>Guava</h3>
+            <p>₹100/kg</p>
+            <button onclick="addToCart('Guava', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw94w3_n5mw3hZu6cC9xx-u4B5M75v6zJMRg&s',
+             100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Guava" style="display: none;">
+                <button onclick="decreaseQuantity('Guava', 100)">-</button>
+                <span id="quantity-Guava">0</span>
+                <button onclick="increaseQuantity('Guava', 100)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Pineapple">
+            <img src="https://gardenerspath.com/wp-content/uploads/2023/01/Pineapples-Sliced-and-Whole.jpg" alt="Pineapple" width = "300" height="200">
+            <h3>Pineapple</h3>
+            <p>₹60/piece</p>
+            <button onclick="addToCart('Pineapple', 'https://gardenerspath.com/wp-content/uploads/2023/01/Pineapples-Sliced-and-Whole.jpg',
+             60)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Pineapple" style="display: none;">
+                <button onclick="decreaseQuantity('Pineapple', 60)">-</button>
+                <span id="quantity-Pineapple">0</span>
+                <button onclick="increaseQuantity('Pineapple', 60)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Sapota">
+            <img src="https://media.istockphoto.com/id/178559463/photo/sapodilla-fruits.jpg?s=612x612&w=0&k=20&c=LyeGF_7Ed2yxfyI564YyB8prQxgVcCWiUhpOoJmlFg4=" alt="Sapota" width = "300" height="200">
+            <h3>Sapota</h3>
+            <p>₹60/kg</p>
+            <button onclick="addToCart('Sapota', 'https://media.istockphoto.com/id/178559463/photo/sapodilla-fruits.jpg?s=612x612&w=0&k=20&c=LyeGF_7Ed2yxfyI564YyB8prQxgVcCWiUhpOoJmlFg4=',
+             60)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Sapota" style="display: none;">
+                <button onclick="decreaseQuantity('Sapota', 60)">-</button>
+                <span id="quantity-Sapota">0</span>
+                <button onclick="increaseQuantity('Sapota', 60)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Dates">
+            <img src="https://www.realsimple.com/thmb/ihYlExhCm2oPQgRRZlo5Ww0M-x8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/dates-nutrition-facts-2000-367b6229847b4b9887d85b0946806035.jpg" alt="Dates" width = "300" height="200">
+            <h3>Dates</h3>
+            <p>₹80/kg</p>
+            <button onclick="addToCart('Dates', 'https://www.realsimple.com/thmb/ihYlExhCm2oPQgRRZlo5Ww0M-x8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/dates-nutrition-facts-2000-367b6229847b4b9887d85b0946806035.jpg',
+             80)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Dates" style="display: none;">
+                <button onclick="decreaseQuantity('Dates', 80)">-</button>
+                <span id="quantity-Dates">0</span>
+                <button onclick="increaseQuantity('Dates', 80)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Coconut">
+            <img src="https://www.shutterstock.com/image-photo/young-coconut-on-white-background-260nw-781368376.jpg" alt="Coconut" width = "300" height="200">
+            <h3>Coconut</h3>
+            <p>₹100/kg</p>
+            <button onclick="addToCart('Coconut', 'https://www.shutterstock.com/image-photo/young-coconut-on-white-background-260nw-781368376.jpg',
+             100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Coconut" style="display: none;">
+                <button onclick="decreaseQuantity('Coconut', 100)">-</button>
+                <span id="quantity-Coconut">0</span>
+                <button onclick="increaseQuantity('Coconut', 100)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Custard Apple">
+            <img src="https://i0.wp.com/images-prod.healthline.com/hlcmsresource/images/AN_images/cherimoya-1296x728-feature.jpg?w=1155&h=1528" alt="Custard Apple" width = "300" height="200">
+            <h3>Custard Apple</h3>
+            <p>₹40/kg</p>
+            <button onclick="addToCart('Custard Apple', 'https://i0.wp.com/images-prod.healthline.com/hlcmsresource/images/AN_images/cherimoya-1296x728-feature.jpg?w=1155&h=1528',
+             40)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Custard Apple" style="display: none;">
+                <button onclick="decreaseQuantity('Custard Apple', 40)">-</button>
+                <span id="quantity-Custard Apple">0</span>
+                <button onclick="increaseQuantity('Custard Apple', 40)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Gooseberry">
+            <img src="https://media.istockphoto.com/id/184290018/photo/green-gooseberries-on-a-white-background.jpg?s=612x612&w=0&k=20&c=QtOY3LDFD53ya9NZ1m8tgxrLGDzhsEv8JgCoJjCNl20=" alt="Gooseberry" width = "300" height="200">
+            <h3>Gooseberry</h3>
+            <p>₹60/kg</p>
+            <button onclick="addToCart('Gooseberry', 'https://media.istockphoto.com/id/184290018/photo/green-gooseberries-on-a-white-background.jpg?s=612x612&w=0&k=20&c=QtOY3LDFD53ya9NZ1m8tgxrLGDzhsEv8JgCoJjCNl20=',
+             60)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Gooseberry" style="display: none;">
+                <button onclick="decreaseQuantity('Gooseberry', 60)">-</button>
+                <span id="quantity-Gooseberry">0</span>
+                <button onclick="increaseQuantity('Gooseberry', 60)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Avocados">
+            <img src="https://domf5oio6qrcr.cloudfront.net/medialibrary/5138/h0618g16207257173805.jpg" alt="Avocados" width = "300" height="200">
+            <h3>Avocados</h3>
+            <p>₹80/kg</p>
+            <button onclick="addToCart('Avocados', 'https://domf5oio6qrcr.cloudfront.net/medialibrary/5138/h0618g16207257173805.jpg',
+             80)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Avocados" style="display: none;">
+                <button onclick="decreaseQuantity('Avocados', 80)">-</button>
+                <span id="quantity-Avocados">0</span>
+                <button onclick="increaseQuantity('Avocados', 80)">+</button>
+            </div>
+        </div>
+         
+    </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

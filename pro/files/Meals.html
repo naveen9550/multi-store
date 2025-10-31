@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meals</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>ENJOY DELICIOUS MEALS</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Veg Meals">
+             
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVtui9UFC6zzGTjunV7vkXiXuyOvdjtaQj0A&s" alt="Veg Meals" width = "300" height="200"> 
+            <h3>Veg Meals</h3>
+            <p>₹100</p>
+            <button onclick="addToCart('Veg Meals', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVtui9UFC6zzGTjunV7vkXiXuyOvdjtaQj0A&s',
+            100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Veg Meals" style="display: none;">
+                <button onclick="decreaseQuantity('Veg Meals', 100)">-</button>
+                <span id="quantity-Veg Meals">0</span>
+                <button onclick="increaseQuantity('Veg Meals', 100)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Chicken Meals">
+             
+            <img src="https://img-global.cpcdn.com/recipes/9f36d83b22622c5f/680x482cq70/chicken-curry-with-white-rice-recipe-main-photo.jpg" alt="Chicken Meals" width = "300" height="200"> 
+            <h3>Chicken Meals</h3>
+            <p>₹150</p>
+            <button onclick="addToCart('Chicken Meals', 'https://img-global.cpcdn.com/recipes/9f36d83b22622c5f/680x482cq70/chicken-curry-with-white-rice-recipe-main-photo.jpg',
+            150)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Chicken Meals" style="display: none;">
+                <button onclick="decreaseQuantity('Chicken Meals', 150)">-</button>
+                <span id="quantity-Chicken Meals">0</span>
+                <button onclick="increaseQuantity('Chicken Meals', 150)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="chicken curry">
+            <img src="https://media.istockphoto.com/id/579767430/photo/chicken-tikka-masala.jpg?s=612x612&w=0&k=20&c=EjeRH4r3w9qQ2WELp5qkqkUh1HbJJwRcFNNv1suOtvM=" alt="chicken curry" width = "300" height="200">
+            <h3>chicken curry</h3>
+            <p>₹100</p>
+            <button onclick="addToCart('chicken curry', 'https://media.istockphoto.com/id/579767430/photo/chicken-tikka-masala.jpg?s=612x612&w=0&k=20&c=EjeRH4r3w9qQ2WELp5qkqkUh1HbJJwRcFNNv1suOtvM=',
+            100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-chicken curry" style="display: none;">
+                <button onclick="decreaseQuantity('chicken curry', 100)">-</button>
+                <span id="quantity-chicken curry">0</span>
+                <button onclick="increaseQuantity('chicken curry', 100)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="VEg Thali">
+            <img src="https://img.freepik.com/free-photo/gourmet-bowl-with-healthy-rice-meat-vegetables-generated-by-ai_188544-14076.jpg" alt="VEg Thali" width = "300" height="200">
+            <h3>VEg Thali</h3>
+            <p>₹200</p>
+            <button onclick="addToCart('VEg Thali', 'https://img.freepik.com/free-photo/gourmet-bowl-with-healthy-rice-meat-vegetables-generated-by-ai_188544-14076.jpg',
+            200)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-VEg Thali" style="display: none;">
+                <button onclick="decreaseQuantity('VEg Thali', 200)">-</button>
+                <span id="quantity-VEg Thali">0</span>
+                <button onclick="increaseQuantity('VEg Thali', 200)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Curd Rice">
+            <img src="https://media.istockphoto.com/id/1168155061/photo/curd-rice-or-thayir-sadam-is-a-delicious-south-indian-recipe-where-cooked-rice-is-mixed-with.jpg?s=612x612&w=0&k=20&c=9ayO_MCk4A6J-UIMfwFHOopJ-Lv-HdHNg99I8xReotQ=" alt="Curd Rice" width = "300" height="200">
+            <h3>Curd Rice</h3>
+            <p>₹60</p>
+            <button onclick="addToCart('Curd Rice', 'https://media.istockphoto.com/id/1168155061/photo/curd-rice-or-thayir-sadam-is-a-delicious-south-indian-recipe-where-cooked-rice-is-mixed-with.jpg?s=612x612&w=0&k=20&c=9ayO_MCk4A6J-UIMfwFHOopJ-Lv-HdHNg99I8xReotQ=',
+             60)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Curd Rice" style="display: none;">
+                <button onclick="decreaseQuantity('Curd Rice', 60)">-</button>
+                <span id="quantity-Curd Rice">0</span>
+                <button onclick="increaseQuantity('Curd Rice', 60)">+</button>
+            </div>
+        </div>
+       </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

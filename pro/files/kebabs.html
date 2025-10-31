@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kebabs</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>ENJOY FRESHLY MADE KEBABS</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Galouti kebab">
+             
+            <img src="https://udaipur.freshkaka.com/image/cache/catalog/Freshkaka%20Udr%20-%20Ashfaq/frozen-delights/819676-gosht-galawati-kebab-1280x720.jpg" alt="Galouti kebab" width = "300" height="200"> 
+            <h3>Galouti kebab</h3>
+            <p>₹500</p>
+            <button onclick="addToCart('Galouti kebab', 'https://udaipur.freshkaka.com/image/cache/catalog/Freshkaka%20Udr%20-%20Ashfaq/frozen-delights/819676-gosht-galawati-kebab-1280x720.jpg',
+            500)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Galouti kebab" style="display: none;">
+                <button onclick="decreaseQuantity('Galouti kebab', 500)">-</button>
+                <span id="quantity-Galouti kebab">0</span>
+                <button onclick="increaseQuantity('Galouti kebab', 500)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Seekh kebab">
+             
+            <img src="https://republicofchicken.in/wp-content/uploads/2020/02/Chicken-Seekh-Kebab.jpg" alt="Seekh kebab" width = "300" height="200"> 
+            <h3>Seekh kebab</h3>
+            <p>₹300</p>
+            <button onclick="addToCart('Seekh kebab', 'https://republicofchicken.in/wp-content/uploads/2020/02/Chicken-Seekh-Kebab.jpg',
+            300)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Seekh kebab" style="display: none;">
+                <button onclick="decreaseQuantity('Seekh kebab', 300)">-</button>
+                <span id="quantity-Seekh kebab">0</span>
+                <button onclick="increaseQuantity('Seekh kebab', 300)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Shami kebab">
+            <img src="https://3.imimg.com/data3/IC/AR/MY-3746163/chicken-shami-kabab.jpg" alt="Shami kebab" width = "300" height="200">
+            <h3>Shami kebab</h3>
+            <p>₹330</p>
+            <button onclick="addToCart('Shami kebab', 'https://3.imimg.com/data3/IC/AR/MY-3746163/chicken-shami-kabab.jpg',
+            330)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Shami kebab" style="display: none;">
+                <button onclick="decreaseQuantity('Shami kebab', 330)">-</button>
+                <span id="quantity-Shami kebab">0</span>
+                <button onclick="increaseQuantity('Shami kebab', 330)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Kalmi kebab">
+            <img src="https://thepepper.in/wp-content/uploads/2019/02/Kalmi-Kabab-2-Piece-1.jpg" alt="Kalmi kebab" width = "300" height="200">
+            <h3>Kalmi kebab</h3>
+            <p>₹370/kg</p>
+            <button onclick="addToCart('Kalmi kebab', 'https://thepepper.in/wp-content/uploads/2019/02/Kalmi-Kabab-2-Piece-1.jpg',
+            370)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Kalmi kebab" style="display: none;">
+                <button onclick="decreaseQuantity('Kalmi kebab', 370)">-</button>
+                <span id="quantity-Kalmi kebab">0</span>
+                <button onclick="increaseQuantity('Kalmi kebab', 370)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Hara bhara kebab">
+            <img src="https://onlinekrishnasweets.com/wp-content/uploads/2022/08/Hara-Bhara-Kabab.jpg" alt="Hara bhara kebab" width = "300" height="200">
+            <h3>Hara bhara kebab</h3>
+            <p>₹220/</p>
+            <button onclick="addToCart('Hara bhara kebab', 'https://onlinekrishnasweets.com/wp-content/uploads/2022/08/Hara-Bhara-Kabab.jpg',
+             220)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Hara bhara kebab" style="display: none;">
+                <button onclick="decreaseQuantity('Hara bhara kebab', 220)">-</button>
+                <span id="quantity-Hara bhara kebab">0</span>
+                <button onclick="increaseQuantity('Hara bhara kebab', 220)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Chelo kebab">
+            <img src="https://media-cdn.tripadvisor.com/media/photo-s/0e/88/2a/da/peter-cat.jpg" alt="Chelo kebab" width = "300" height="200">
+            <h3>Chelo kebab</h3>
+            <h3>1.25 l</h3>
+            <p>₹30</p>
+            <button onclick="addToCart('Chelo kebab', 'https://media-cdn.tripadvisor.com/media/photo-s/0e/88/2a/da/peter-cat.jpg',
+             30)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Chelo kebab" style="display: none;">
+                <button onclick="decreaseQuantity('Chelo kebab', 30)">-</button>
+                <span id="quantity-Chelo kebab">0</span>
+                <button onclick="increaseQuantity('Chelo kebab', 30)">+</button>
+            </div>
+        </div>
+         
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

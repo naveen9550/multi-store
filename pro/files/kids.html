@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>KIDS</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="T-shirt">
+             
+            <img src="https://m.media-amazon.com/images/I/71K4jN8DkXL._AC_UY1100_.jpg" alt="T-shirt" width = "300" height="200"> 
+            <h3>T-shirt</h3>
+            <p>₹100</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    
+                </select>
+            </div>
+            <button onclick="addToCart('T-shirt', 'https://m.media-amazon.com/images/I/71K4jN8DkXL._AC_UY1100_.jpg',
+            100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-T-shirt" style="display: none;">
+                <button onclick="decreaseQuantity('T-shirt', 100)">-</button>
+                <span id="quantity-T-shirt">0</span>
+                <button onclick="increaseQuantity('T-shirt', 100)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Shorts">
+             
+            <img src="https://m.media-amazon.com/images/I/61Kc8sME22L._AC_UY1100_.jpg" alt="Shorts" width = "300" height="200"> 
+            <h3>Shorts</h3>
+            <p>₹150</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Shorts', 'https://m.media-amazon.com/images/I/61Kc8sME22L._AC_UY1100_.jpg',
+            150)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Shorts" style="display: none;">
+                <button onclick="decreaseQuantity('Shorts', 150)">-</button>
+                <span id="quantity-Shorts">0</span>
+                <button onclick="increaseQuantity('Shorts', 150)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Kurta Pajama">
+             
+            <img src="https://5.imimg.com/data5/ANDROID/Default/2022/1/BY/SN/SQ/77883143/product-jpeg-500x500.jpg" alt="Kurta Pajama" width = "300" height="200"> 
+            <h3>Kurta Pajama</h3>
+            <p>₹130</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Kurta Pajama', 'https://5.imimg.com/data5/ANDROID/Default/2022/1/BY/SN/SQ/77883143/product-jpeg-500x500.jpg',
+            130)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Kurta Pajama" style="display: none;">
+                <button onclick="decreaseQuantity('Kurta Pajama', 130)">-</button>
+                <span id="quantity-Kurta Pajama">0</span>
+                <button onclick="increaseQuantity('Kurta Pajama', 130)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Formal Suit">
+             
+            <img src="https://www.mumkins.in/cdn/shop/files/boys-suit-bs115843-navyblue-1.jpg?v=1712985769&width=1080" alt="Formal Suit" width = "300" height="200"> 
+            <h3>Formal Suit</h3>
+            <p>₹500</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Formal Suit', 'https://www.mumkins.in/cdn/shop/files/boys-suit-bs115843-navyblue-1.jpg?v=1712985769&width=1080',
+            500)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Formal Suit" style="display: none;">
+                <button onclick="decreaseQuantity('Formal Suit', 500)">-</button>
+                <span id="quantity-Formal Suit">0</span>
+                <button onclick="increaseQuantity('Formal Suit', 500)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Ethnic Sherwani">
+             
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/9/344075285/TB/QV/TO/187806570/kids-ethnic-indo-western-sherwani-set.jpg" alt="Ethnic Sherwani" width = "300" height="200"> 
+            <h3>Ethnic Sherwani</h3>
+            <p>₹1000</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>>
+                </select>
+            </div>
+            <button onclick="addToCart('Ethnic Sherwani', 'https://5.imimg.com/data5/SELLER/Default/2023/9/344075285/TB/QV/TO/187806570/kids-ethnic-indo-western-sherwani-set.jpg',
+            1000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Ethnic Sherwani" style="display: none;">
+                <button onclick="decreaseQuantity('Ethnic Sherwani', 1000)">-</button>
+                <span id="quantity-Ethnic Sherwani">0</span>
+                <button onclick="increaseQuantity('Ethnic Sherwani', 1000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Skirt">
+             
+            <img src="https://stanwellskids.in/cdn/shop/files/jeansskirt_topsbabygirlsstanwellskidscasualdressesinfant_3.jpg?v=1710233855&width=1080" alt="Skirt" width = "300" height="200"> 
+            <h3>Skirt</h3>
+            <p>₹200</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Skirt', 'https://stanwellskids.in/cdn/shop/files/jeansskirt_topsbabygirlsstanwellskidscasualdressesinfant_3.jpg?v=1710233855&width=1080',
+            200)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Skirt" style="display: none;">
+                <button onclick="decreaseQuantity('Skirt', 200)">-</button>
+                <span id="quantity-Skirt">0</span>
+                <button onclick="increaseQuantity('Skirt', 200)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Leggings">
+             
+            <img src="https://m.media-amazon.com/images/I/81YYcKQ7IvL._AC_UY1100_.jpg" alt="Leggings" width = "300" height="200"> 
+            <h3>Leggings</h3>
+            <p>₹300</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Leggings', 'https://m.media-amazon.com/images/I/81YYcKQ7IvL._AC_UY1100_.jpg',
+            300)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Leggings" style="display: none;">
+                <button onclick="decreaseQuantity('Leggings', 300)">-</button>
+                <span id="quantity-Leggings">0</span>
+                <button onclick="increaseQuantity('Leggings', 300)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Ethnic Lehenga">
+             
+            <img src="https://images.meesho.com/images/products/102452215/gz1dx_512.webp" alt="Ethnic Lehenga" width = "300" height="200"> 
+            <h3>Ethnic Lehenga</h3>
+            <p>₹500</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Ethnic Lehenga', 'https://images.meesho.com/images/products/102452215/gz1dx_512.webp',
+            500)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Ethnic Lehenga" style="display: none;">
+                <button onclick="decreaseQuantity('Ethnic Lehenga', 500)">-</button>
+                <span id="quantity-Ethnic Lehenga">0</span>
+                <button onclick="increaseQuantity('Ethnic Lehenga', 500)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Kurti with Leggings">
+             
+            <img src="https://5.imimg.com/data5/QI/CS/MY-3675896/kids-fancy-kurties-with-legging.jpg" alt="Kurti with Leggings" width = "300" height="200"> 
+            <h3>Kurti with Leggings</h3>
+            <p>₹400</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Kurti with Leggings', 'https://5.imimg.com/data5/QI/CS/MY-3675896/kids-fancy-kurties-with-legging.jpg',
+            400)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Kurti with Leggings" style="display: none;">
+                <button onclick="decreaseQuantity('Kurti with Leggings', 400)">-</button>
+                <span id="quantity-Kurti with Leggings">0</span>
+                <button onclick="increaseQuantity('Kurti with Leggings', 400)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Tunic Top">
+             
+            <img src="https://i.pinimg.com/550x/ab/c9/b6/abc9b6bbcd325fcc54f880a2722f31a6.jpg" alt="Tunic Top" width = "300" height="200"> 
+            <h3>Tunic Top</h3>
+            <p>₹300</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Tunic Top', 'https://i.pinimg.com/550x/ab/c9/b6/abc9b6bbcd325fcc54f880a2722f31a6.jpg',
+            300)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Tunic Top" style="display: none;">
+                <button onclick="decreaseQuantity('Tunic Top', 300)">-</button>
+                <span id="quantity-Tunic Top">0</span>
+                <button onclick="increaseQuantity('Tunic Top', 300)">+</button>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            let size = document.getElementById('size').value;
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

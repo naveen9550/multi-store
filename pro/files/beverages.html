@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beverages</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>ENJOY CHILLED DRINKS</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Thumsup">
+             
+            <img src="https://5.imimg.com/data5/SELLER/Default/2022/7/QN/AH/TM/145631512/1-25-litre-thumbs-up-cold-drink-500x500.jpg" alt="Thumsup" width = "300" height="200"> 
+            <h3>Thumsup</h3>
+            <h3>1.25 l</h3>
+            <p>₹90</p>
+            <button onclick="addToCart('Thumsup', 'https://5.imimg.com/data5/SELLER/Default/2022/7/QN/AH/TM/145631512/1-25-litre-thumbs-up-cold-drink-500x500.jpg',
+            90)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Thumsup" style="display: none;">
+                <button onclick="decreaseQuantity('Thumsup', 90)">-</button>
+                <span id="quantity-Thumsup">0</span>
+                <button onclick="increaseQuantity('Thumsup', 90)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Sprite">
+             
+            <img src="https://www.bigbasket.com/media/uploads/p/xl/265702_11-sprite-soft-drink-lime-flavoured.jpg" alt="Sprite" width = "300" height="200"> 
+            <h3>Sprite</h3>
+            <h3>1.25 l</h3>
+            <p>₹90</p>
+            <button onclick="addToCart('Sprite', 'https://www.bigbasket.com/media/uploads/p/xl/265702_11-sprite-soft-drink-lime-flavoured.jpg',
+            90)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Sprite" style="display: none;">
+                <button onclick="decreaseQuantity('Sprite', 90)">-</button>
+                <span id="quantity-Sprite">0</span>
+                <button onclick="increaseQuantity('Sprite', 90)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Slice">
+            <img src="https://www.jiomart.com/images/product/original/491086175/tropicano-slice-mango-drink-1-75-l-product-images-o491086175-p491086175-0-202207272007.jpg?im=Resize=(420,420)" alt="Slice" width = "300" height="200">
+            <h3>Slice</h3>
+            <h3>1.2 l</h3>
+            <p>₹85</p>
+            <button onclick="addToCart('Slice', 'https://www.jiomart.com/images/product/original/491086175/tropicano-slice-mango-drink-1-75-l-product-images-o491086175-p491086175-0-202207272007.jpg?im=Resize=(420,420)',
+            85)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Slice" style="display: none;">
+                <button onclick="decreaseQuantity('Slice', 85)">-</button>
+                <span id="quantity-Slice">0</span>
+                <button onclick="increaseQuantity('Slice', 85)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Thumsup pet">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2022/7/HU/UY/SS/145631512/250ml-thumbs-up-cold-drink-500x500.jpg" alt="Thumsup pet" width = "300" height="200">
+            <h3>Thumsup pet</h3>
+            <h3>250 ml</h3>
+            <p>₹25</p>
+            <button onclick="addToCart('Thumsup pet', 'https://5.imimg.com/data5/SELLER/Default/2022/7/HU/UY/SS/145631512/250ml-thumbs-up-cold-drink-500x500.jpg',
+            25)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Thumsup pet" style="display: none;">
+                <button onclick="decreaseQuantity('Thumsup pet', 25)">-</button>
+                <span id="quantity-Thumsup pet">0</span>
+                <button onclick="increaseQuantity('Thumsup pet', 25)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Sprite pet">
+            <img src="https://www.jiomart.com/images/product/original/491334836/sprite-250-ml-product-images-o491334836-p491334836-0-202209301806.jpg" alt="Sprite pet" width = "300" height="200">
+            <h3>Sprite pet</h3>
+            <h3>250 ml</h3>
+            <p>₹25</p>
+            <button onclick="addToCart('Sprite pet', 'https://www.jiomart.com/images/product/original/491334836/sprite-250-ml-product-images-o491334836-p491334836-0-202209301806.jpg',
+             25)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Sprite pet" style="display: none;">
+                <button onclick="decreaseQuantity('Sprite pet', 25)">-</button>
+                <span id="quantity-Sprite pet">0</span>
+                <button onclick="increaseQuantity('Sprite pet', 25)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Thumsup can">
+            <img src="https://m.media-amazon.com/images/I/61yecBpCDhL.jpg" alt="Thumsup can" width = "300" height="200">
+            <h3>Thumsup can</h3>
+            <h3>300 ml</h3>
+            <p>₹40</p>
+            <button onclick="addToCart('Thumsup can', 'https://m.media-amazon.com/images/I/61yecBpCDhL.jpg',
+             40)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Thumsup can" style="display: none;">
+                <button onclick="decreaseQuantity('Thumsup can', 40)">-</button>
+                <span id="quantity-Thumsup can">0</span>
+                <button onclick="increaseQuantity('Thumsup can', 40)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Sprite can">
+            <img src="https://www.bigbasket.com/media/uploads/p/l/276214_9-sprite-soft-drink-lime-flavoured.jpg" alt="Sprite can" width = "300" height="200">
+            <h3>Sprite can</h3>
+            <h3>300 ml</h3>
+            <p>₹40kg</p>
+            <button onclick="addToCart('Sprite can', 'https://www.bigbasket.com/media/uploads/p/l/276214_9-sprite-soft-drink-lime-flavoured.jpg',
+             40)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Sprite can" style="display: none;">
+                <button onclick="decreaseQuantity('Sprite can', 40)">-</button>
+                <span id="quantity-Sprite can">0</span>
+                <button onclick="increaseQuantity('Sprite can', 40)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Cococola">
+            <img src="https://5.imimg.com/data5/PF/KS/QI/SELLER-107310956/1-500x500.PNG" alt="Cococola" width = "300" height="200">
+            <h3>Cococola</h3>
+            <h3>1.25 l</h3>
+            <p>₹90</p>
+            <button onclick="addToCart('Cococola', 'https://5.imimg.com/data5/PF/KS/QI/SELLER-107310956/1-500x500.PNG',
+             90)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Cococola" style="display: none;">
+                <button onclick="decreaseQuantity('Cococola', 90)">-</button>
+                <span id="quantity-Cococola">0</span>
+                <button onclick="increaseQuantity('Cococola', 90)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Appyfizz">
+            <img src="https://www.bigbasket.com/media/uploads/p/m/265692-2_8-appy-fizz-apple-juice-based-drink.jpg" alt="Appyfizz" width = "300" height="200">
+            <h3>Appyfizz</h3>
+            <h3>250 ml</h3>
+            <p>₹30</p>
+            <button onclick="addToCart('Appyfizz', 'https://www.bigbasket.com/media/uploads/p/m/265692-2_8-appy-fizz-apple-juice-based-drink.jpg',
+             30)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Appyfizz" style="display: none;">
+                <button onclick="decreaseQuantity('Appyfizz', 30)">-</button>
+                <span id="quantity-Appyfizz">0</span>
+                <button onclick="increaseQuantity('Appyfizz', 30)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Badam milk">
+            <img src="https://awesomedairy.com/wp-content/uploads/2017/12/Amul-Kool-flavoured-milk-Badam.png" alt="Badam milk" width = "300" height="200">
+            <h3>Badam milk</h3>
+            <h3>250 ml</h3>
+            <p>₹30</p>
+            <button onclick="addToCart('Badam milk', 'https://awesomedairy.com/wp-content/uploads/2017/12/Amul-Kool-flavoured-milk-Badam.png',
+             30)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Badam milk" style="display: none;">
+                <button onclick="decreaseQuantity('Badam milk', 30)">-</button>
+                <span id="quantity-Badam milk">0</span>
+                <button onclick="increaseQuantity('Badam milk', 30)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Limca">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2021/11/SC/WY/YL/51865166/new-product-500x500.jpeg" alt="Limca" width = "300" height="200">
+            <h3>Limca</h3>
+            <h3>500 ml</h3>
+            <p>₹40</p>
+            <button onclick="addToCart('Limca', 'https://5.imimg.com/data5/SELLER/Default/2021/11/SC/WY/YL/51865166/new-product-500x500.jpeg',
+             40)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Limca" style="display: none;">
+                <button onclick="decreaseQuantity('Limca', 40)">-</button>
+                <span id="quantity-Limca">0</span>
+                <button onclick="increaseQuantity('Limca', 40)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Thumsup Soft">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/11/362522763/DY/MH/OZ/18849970/product-647-1.jpg" alt="Thumsup Soft" width = "300" height="200">
+            <h3>Thumsup</h3>
+            <h3>2.25 l</h3>
+            <p>₹100</p>
+            <button onclick="addToCart('Thumsup Soft', 'https://5.imimg.com/data5/SELLER/Default/2023/11/362522763/DY/MH/OZ/18849970/product-647-1.jpg',
+             100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Thumsup Soft" style="display: none;">
+                <button onclick="decreaseQuantity('Thumsup Soft', 100)">-</button>
+                <span id="quantity-Thumsup Soft">0</span>
+                <button onclick="increaseQuantity('Thumsup Soft', 100)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Sprite Soft">
+            <img src="https://www.jiomart.com/images/product/original/490004166/sprite-2-25-l-product-images-o490004166-p490004166-0-202203151005.jpg" alt="Sprite Soft" width = "300" height="200">
+            <h3>Sprite</h3>
+            <h3>2.25 l</h3>
+            <p>₹100</p>
+            <button onclick="addToCart('Sprite Soft', 'https://www.jiomart.com/images/product/original/490004166/sprite-2-25-l-product-images-o490004166-p490004166-0-202203151005.jpg',
+             100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Sprite Soft" style="display: none;">
+                <button onclick="decreaseQuantity('Sprite Soft', 100)">-</button>
+                <span id="quantity-Sprite Soft">0</span>
+                <button onclick="increaseQuantity('Sprite Soft', 100)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Slice Soft">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/3/293407139/ZV/XD/NY/181025567/61ljb01hekl-sl1500-.jpg" alt="Slice Soft" width = "300" height="200">
+            <h3>Slice</h3>
+            <h3>1.75 l</h3>
+            <p>₹100</p>
+            <button onclick="addToCart('Slice Soft', 'https://5.imimg.com/data5/SELLER/Default/2023/3/293407139/ZV/XD/NY/181025567/61ljb01hekl-sl1500-.jpg',
+             100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Slice Soft" style="display: none;">
+                <button onclick="decreaseQuantity('Slice Soft', 100)">-</button>
+                <span id="quantity-Slice Soft">0</span>
+                <button onclick="increaseQuantity('Slice Soft', 100)">+</button>
+            </div>
+        </div>
+         
+         
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>body&bath</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>KEEP YOUR BODY CLEAN</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Silkening Shower Wash Madurai Jasmine & Mogra">
+             
+            <img src="https://m.media-amazon.com/images/I/71AUO3CMxCL._AC_UF894,1000_QL80_.jpg" alt="Silkening Shower Wash Madurai Jasmine & Mogra" width = "300" height="200"> 
+            <h3>Silkening Shower Wash Madurai Jasmine & Mogra</h3>
+            <p>₹350</p>
+            <button onclick="addToCart('Silkening Shower Wash Madurai Jasmine & Mogra', 'https://m.media-amazon.com/images/I/71AUO3CMxCL._AC_UF894,1000_QL80_.jpg',
+            350)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Silkening Shower Wash Madurai Jasmine & Mogra" style="display: none;">
+                <button onclick="decreaseQuantity('Silkening Shower Wash Madurai Jasmine & Mogra', 350)">-</button>
+                <span id="quantity-Silkening Shower Wash Madurai Jasmine & Mogra">0</span>
+                <button onclick="increaseQuantity('Silkening Shower Wash Madurai Jasmine & Mogra', 350)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Rose & Jasmine Body Cleanser">
+             
+            <img src="https://images-eu.ssl-images-amazon.com/images/I/41uX8SScUzL._AC_UL210_SR210,210_.jpg" alt="Rose & Jasmine Body Cleanser" width = "300" height="200"> 
+            <h3>Rose & Jasmine Body Cleanser</h3>
+            <p>₹1495</p>
+            <button onclick="addToCart('Rose & Jasmine Body Cleanser', 'https://images-eu.ssl-images-amazon.com/images/I/41uX8SScUzL._AC_UL210_SR210,210_.jpg',
+            1495)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Rose & Jasmine Body Cleanser" style="display: none;">
+                <button onclick="decreaseQuantity('Rose & Jasmine Body Cleanser', 1495)">-</button>
+                <span id="quantity-Rose & Jasmine Body Cleanser">0</span>
+                <button onclick="increaseQuantity('Rose & Jasmine Body Cleanser', 1495)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="British Rose Shower Gel">
+             
+            <img src="https://images-static.nykaa.com/media/catalog/product/c/2/c2ccd6dE000865_1.jpg" alt="British Rose Shower Gel" width = "300" height="200"> 
+            <h3>British Rose Shower Gel</h3>
+            <p>₹300 (2pc)</p>
+            <button onclick="addToCart('British Rose Shower Gel', 'https://images-static.nykaa.com/media/catalog/product/c/2/c2ccd6dE000865_1.jpg',
+            600)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-British Rose Shower Gel" style="display: none;">
+                <button onclick="decreaseQuantity('British Rose Shower Gel', 600)">-</button>
+                <span id="quantity-British Rose Shower Gel">0</span>
+                <button onclick="increaseQuantity('British Rose Shower Gel', 600)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Japanese Cherry Blossom Body Lotion">
+             
+            <img src="https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw9b2d811a/large/026354084.jpg" alt="Japanese Cherry Blossom Body Lotion" width = "300" height="200"> 
+            <h3>Japanese Cherry Blossom Body Lotion</h3>
+            <p>₹2000</p>
+            <button onclick="addToCart('Japanese Cherry Blossom Body Lotion', 'https://www.bathandbodyworks.in/on/demandware.static/-/Sites-bathandbody_master_catalog/default/dw9b2d811a/large/026354084.jpg',
+            2000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Japanese Cherry Blossom Body Lotion" style="display: none;">
+                <button onclick="decreaseQuantity('Japanese Cherry Blossom Body Lotion', 2000)">-</button>
+                <span id="quantity-Japanese Cherry Blossom Body Lotion">0</span>
+                <button onclick="increaseQuantity('Japanese Cherry Blossom Body Lotion', 2000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="French Lavender Shower Gel">
+             
+            <img src="https://cosmocosmetics.in/cdn/shop/products/lavender-2.jpg?v=1678687329&width=1946" alt="French Lavender Shower Gel" width = "300" height="200"> 
+            <h3>French Lavender Shower Gel</h3>
+            <p>₹355</p>
+            <button onclick="addToCart('French Lavender Shower Gel', 'https://cosmocosmetics.in/cdn/shop/products/lavender-2.jpg?v=1678687329&width=1946',
+            355)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-French Lavender Shower Gel" style="display: none;">
+                <button onclick="decreaseQuantity('French Lavender Shower Gel', 355)">-</button>
+                <span id="quantity-French Lavender Shower Gel">0</span>
+                <button onclick="increaseQuantity('French Lavender Shower Gel', 355)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Bio Apricot Refreshing Body Wash">
+             
+            <img src="https://assets.truemeds.in/Images/ProductImage/TM-LINT1-001360/BIOTIQUE-APRICOT-REFRESHING-BODY-WASH-190-ML_biotique-apricot-refreshing-body-wash-190-ml--TM-LINT1-001360_1.png" alt="Bio Apricot Refreshing Body Wash" width = "300" height="200"> 
+            <h3>Bio Apricot Refreshing Body Wash</h3>
+            <p>₹190</p>
+            <button onclick="addToCart('Bio Apricot Refreshing Body Wash', 'https://assets.truemeds.in/Images/ProductImage/TM-LINT1-001360/BIOTIQUE-APRICOT-REFRESHING-BODY-WASH-190-ML_biotique-apricot-refreshing-body-wash-190-ml--TM-LINT1-001360_1.png',
+            190)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Bio Apricot Refreshing Body Wash" style="display: none;">
+                <button onclick="decreaseQuantity('Bio Apricot Refreshing Body Wash', 190)">-</button>
+                <span id="quantity-Bio Apricot Refreshing Body Wash">0</span>
+                <button onclick="increaseQuantity('Bio Apricot Refreshing Body Wash', 190)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Hawaiian Rumba Body Mist">
+             
+            <img src="https://plumgoodness.com/cdn/shop/files/HR_BM100ml_02.jpg?v=1718349665&width=1080" alt="Hawaiian Rumba Body Mist" width = "300" height="200"> 
+            <h3>Hawaiian Rumba Body Mist</h3>
+            <p>₹326</p>
+            <button onclick="addToCart('Hawaiian Rumba Body Mist', 'https://plumgoodness.com/cdn/shop/files/HR_BM100ml_02.jpg?v=1718349665&width=1080',
+            326)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Hawaiian Rumba Body Mist" style="display: none;">
+                <button onclick="decreaseQuantity('Hawaiian Rumba Body Mist', 326)">-</button>
+                <span id="quantity-Hawaiian Rumba Body Mist">0</span>
+                <button onclick="increaseQuantity('Hawaiian Rumba Body Mist', 326)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Herbal Sandalwood Soap">
+             
+            <img src="https://khadiessentials.com/cdn/shop/products/8904422900363SandalwoodSoap.jpg?v=1659440581" alt="Herbal Sandalwood Soap" width = "300" height="200"> 
+            <h3>Herbal Sandalwood Soap</h3>
+            <p>₹50</p>
+            <button onclick="addToCart('Herbal Sandalwood Soap', 'https://khadiessentials.com/cdn/shop/products/8904422900363SandalwoodSoap.jpg?v=1659440581',
+            50)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Herbal Sandalwood Soap" style="display: none;">
+                <button onclick="decreaseQuantity('Herbal Sandalwood Soap', 50)">-</button>
+                <span id="quantity-Herbal Sandalwood Soap">0</span>
+                <button onclick="increaseQuantity('Herbal Sandalwood Soap', 50)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Men Body Deodorizer">
+             
+            <img src="https://www.allhomeproduct.in/wp-content/uploads/2019/06/Nivea-Men-Body-Deodorizer-Intense-120ml-1.jpeg" alt="Men Body Deodorizer" width = "300" height="200"> 
+            <h3>Men Body Deodorizer</h3>
+            <p>₹250</p>
+            <button onclick="addToCart('Men Body Deodorizer', 'https://www.allhomeproduct.in/wp-content/uploads/2019/06/Nivea-Men-Body-Deodorizer-Intense-120ml-1.jpeg',
+            250)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Men Body Deodorizer" style="display: none;">
+                <button onclick="decreaseQuantity('Men Body Deodorizer', 250)">-</button>
+                <span id="quantity-Men Body Deodorizer">0</span>
+                <button onclick="increaseQuantity('Men Body Deodorizer', 250)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Ubtan Body Scrub">
+             
+            <img src="https://m.media-amazon.com/images/I/61ar-bPyrIL.jpg" alt="Ubtan Body Scrub" width = "300" height="200"> 
+            <h3>Ubtan Body Scrub</h3>
+            <p>₹418</p>
+            <button onclick="addToCart('Ubtan Body Scrub', 'https://m.media-amazon.com/images/I/61ar-bPyrIL.jpg',
+            418)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Ubtan Body Scrub" style="display: none;">
+                <button onclick="decreaseQuantity('Ubtan Body Scrub', 418)">-</button>
+                <span id="quantity-Ubtan Body Scrub">0</span>
+                <button onclick="increaseQuantity('Ubtan Body Scrub', 418)">+</button>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

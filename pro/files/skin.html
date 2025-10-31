@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skin</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>SMAKE SURE TO TAKE CARE OF YOUR SKIN</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Cleanser">
+             
+            <img src="https://earthrhythm.com/cdn/shop/products/ahabha.jpg?v=1686812238&width=3165" alt="Cleanser" width = "300" height="200"> 
+            <h3>EXFOLIATING FACE CLEANSER WITH AHA & BHA</h3>
+            <p>₹230</p>
+            <button onclick="addToCart('Cleanser', 'https://earthrhythm.com/cdn/shop/products/ahabha.jpg?v=1686812238&width=3165',
+            230)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Cleanser" style="display: none;">
+                <button onclick="decreaseQuantity('Cleanser', 230)">-</button>
+                <span id="quantity-Cleanser">0</span>
+                <button onclick="increaseQuantity('Cleanser', 230)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Toner">
+             
+            <img src="https://pixies.in/media/catalog/product/cache/e9780188a08ae15edb442fcb34502371/m/a/mamaearth_rose_water_face_toner_.jpg" alt="Toner" width = "300" height="200"> 
+            <h3>Mamaearth Rose Water Face Toner with Witch Hazel & Rose Water for Pore Tightening (200ml)</h3>
+            <p>₹380</p>
+            <button onclick="addToCart('Toner', 'https://pixies.in/media/catalog/product/cache/e9780188a08ae15edb442fcb34502371/m/a/mamaearth_rose_water_face_toner_.jpg',
+            380)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Toner" style="display: none;">
+                <button onclick="decreaseQuantity('Toner', 380)">-</button>
+                <span id="quantity-Toner">0</span>
+                <button onclick="increaseQuantity('Toner', 380)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Moisturizer">
+             
+            <img src="https://m.media-amazon.com/images/I/61c8CVI7hRL.jpg" alt="Moisturizer" width = "300" height="200"> 
+            <h3>Undry Clinic Hydrating Facial Moisturizer Spf 30+ For Dry Skin 80Ml</h3>
+            <p>₹199</p>
+            <button onclick="addToCart('Moisturizer', 'https://m.media-amazon.com/images/I/61c8CVI7hRL.jpg',
+            199)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Moisturizer" style="display: none;">
+                <button onclick="decreaseQuantity('Moisturizer', 199)">-</button>
+                <span id="quantity-Moisturizer">0</span>
+                <button onclick="increaseQuantity('Moisturizer', 199)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Exfoliation">
+             
+            <img src="https://loveearth.in/cdn/shop/files/1_1.jpg?v=1710415332&width=2048" alt="Exfoliation" width = "300" height="200"> 
+            <h3>Anti Acne & Chemical Exfoliation Foaming Face Wash For Sensitive Skin, Oil Control 100Ml </h3>
+            <p>₹449</p>
+            <button onclick="addToCart('Exfoliation', 'https://loveearth.in/cdn/shop/files/1_1.jpg?v=1710415332&width=2048',
+            449)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Exfoliation" style="display: none;">
+                <button onclick="decreaseQuantity('Exfoliation', 449)">-</button>
+                <span id="quantity-Exfoliation">0</span>
+                <button onclick="increaseQuantity('Exfoliation', 449)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Sunscreen">
+             
+            <img src="https://beuflix.com/cdn/shop/files/PondsSerumBoostSunscreenCreamSPF55_50gm_-1_large.jpg?v=1709221320" alt="Sunscreen" width = "300" height="200"> 
+            <h3>Face Sunscreen</h3>
+            <p>₹200 (2pc)</p>
+            <button onclick="addToCart('Sunscreen', 'https://beuflix.com/cdn/shop/files/PondsSerumBoostSunscreenCreamSPF55_50gm_-1_large.jpg?v=1709221320',
+            200)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Sunscreen" style="display: none;">
+                <button onclick="decreaseQuantity('Sunscreen', 200)">-</button>
+                <span id="quantity-Sunscreen">0</span>
+                <button onclick="increaseQuantity('Sunscreen', 200)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Serum">
+             
+            <img src="https://m.media-amazon.com/images/I/51wERqBeGLL._AC_UF1000,1000_QL80_.jpg" alt="Serum" width = "300" height="200"> 
+            <h3>Garnier Skin Naturals, Bright Complete 30X Vitamin C Booster Face Serum for Men & Women, 30 ml</h3>
+            <p>₹300</p>
+            <button onclick="addToCart('Serum', 'https://m.media-amazon.com/images/I/51wERqBeGLL._AC_UF1000,1000_QL80_.jpg',
+            300)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Serum" style="display: none;">
+                <button onclick="decreaseQuantity('Serum', 300)">-</button>
+                <span id="quantity-Serum">0</span>
+                <button onclick="increaseQuantity('Serum', 300)">+</button>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

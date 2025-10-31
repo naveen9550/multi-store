@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biryani</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>WELCOME TO THE WORLD OF BIRYANI</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Chicken biryani">
+             
+            <img src="https://www.licious.in/blog/wp-content/uploads/2022/06/chicken-hyderabadi-biryani-01.jpg" alt="Chicken biryani" width = "300" height="200"> 
+            <h3>Chicken biryani</h3>
+            <p>₹200</p>
+            <button onclick="addToCart('Chicken biryani', 'https://www.licious.in/blog/wp-content/uploads/2022/06/chicken-hyderabadi-biryani-01.jpg',
+            200)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Chicken biryani" style="display: none;">
+                <button onclick="decreaseQuantity('Chicken biryani', 200)">-</button>
+                <span id="quantity-Chicken biryani">0</span>
+                <button onclick="increaseQuantity('Chicken biryani', 200)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Mutton biryani">
+             
+            <img src="https://www.ruchifoodline.com/recipes//cdn/recipes/Best-Mutton-Biryani-Recipe.jpg" alt="Mutton biryani" width = "300" height="200"> 
+            <h3>Mutton biryani</h3>
+            <p>₹300</p>
+            <button onclick="addToCart('Mutton biryani', 'https://www.ruchifoodline.com/recipes//cdn/recipes/Best-Mutton-Biryani-Recipe.jpg',
+            300)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Mutton biryani" style="display: none;">
+                <button onclick="decreaseQuantity('Mutton biryani', 300)">-</button>
+                <span id="quantity-Mutton biryani">0</span>
+                <button onclick="increaseQuantity('Mutton biryani', 300)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Egg biryani">
+            <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2020/02/instant-pot-egg-biryani.jpg" alt="Egg biryani" width = "300" height="200">
+            <h3>Egg biryani</h3>
+            <p>₹170</p>
+            <button onclick="addToCart('Egg biryani', 'https://www.indianhealthyrecipes.com/wp-content/uploads/2020/02/instant-pot-egg-biryani.jpg',
+            170)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Egg biryani" style="display: none;">
+                <button onclick="decreaseQuantity('Egg biryani', 170)">-</button>
+                <span id="quantity-Egg biryani">0</span>
+                <button onclick="increaseQuantity('Egg biryani', 170)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Veg biryani">
+            <img src="https://www.madhuseverydayindian.com/wp-content/uploads/2022/11/easy-vegetable-biryani.jpg" alt="Veg biryani" width = "300" height="200">
+            <h3>Veg biryani</h3>
+            <p>₹150</p>
+            <button onclick="addToCart('Veg biryani', 'https://www.madhuseverydayindian.com/wp-content/uploads/2022/11/easy-vegetable-biryani.jpg',
+            150)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Veg biryani" style="display: none;">
+                <button onclick="decreaseQuantity('Veg biryani', 150)">-</button>
+                <span id="quantity-Veg biryani">0</span>
+                <button onclick="increaseQuantity('Veg biryani', 150)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Prawns biryani">
+            <img src="https://uk.thespicetailor.com/cdn/shop/collections/29-MOUTH-WATERING_MALABAR_PRAWN_BIRYANI.jpg?v=1675065870" alt="Prawns biryani" width = "300" height="200">
+            <h3>Prawns biryani</h3>
+            <p>₹300</p>
+            <button onclick="addToCart('Prawns biryani', 'https://uk.thespicetailor.com/cdn/shop/collections/29-MOUTH-WATERING_MALABAR_PRAWN_BIRYANI.jpg?v=1675065870',
+             300)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Prawns biryani" style="display: none;">
+                <button onclick="decreaseQuantity('Prawns biryani', 300)">-</button>
+                <span id="quantity-Prawns biryani">0</span>
+                <button onclick="increaseQuantity('Prawns biryani', 300)">+</button>
+            </div>
+        </div>
+            
+        <div class="item" data-name="Fish biryani">
+            <img src="https://i0.wp.com/spicykitchen.net/wp-content/uploads/2012/02/kerala-fish-biriyani.jpg?fit=640%2C533&ssl=1" alt="Fish biryani" width = "300" height="200">
+            <h3>Fish biryani</h3>
+            <p>₹250</p>
+            <button onclick="addToCart('Fish biryani', 'https://i0.wp.com/spicykitchen.net/wp-content/uploads/2012/02/kerala-fish-biriyani.jpg?fit=640%2C533&ssl=1',
+             250)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Fish biryani" style="display: none;">
+                <button onclick="decreaseQuantity('Fish biryani', 250)">-</button>
+                <span id="quantity-Fish biryani">0</span>
+                <button onclick="increaseQuantity('Fish biryani', 250)">+</button>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

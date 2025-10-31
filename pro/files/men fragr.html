@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men fragrance</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>MAKE YOUR FRIENDS TO ENJOY BEING WITH YOU</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Ajmal Silver Shade">
+             
+            <img src="https://en-sa.ajmal.com/media/catalog/product/cache/7db5978f8213027e9a230423563b06cd/s/i/silver_shade_02.jpg" alt="Ajmal Silver Shade" width = "300" height="200"> 
+            <h3>Silver Shade</h3>
+            <p>₹2999</p>
+            <button onclick="addToCart('Ajmal Silver Shade', 'https://en-sa.ajmal.com/media/catalog/product/cache/7db5978f8213027e9a230423563b06cd/s/i/silver_shade_02.jpg',
+            2999)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Ajmal Silver Shade" style="display: none;">
+                <button onclick="decreaseQuantity('Ajmal Silver Shade', 2999)">-</button>
+                <span id="quantity-Ajmal Silver Shade">0</span>
+                <button onclick="increaseQuantity('Ajmal Silver Shade', 2999)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Forest Essentials Mr. Vetiver">
+             
+            <img src="https://img.forestessentialsindia.com/pub/media/catalog/product/1/0/1084_body_mist_sandalwood_vetiver_50ml_front_copy.png" alt="Forest Essentials Mr. Vetiver" width = "300" height="200"> 
+            <h3>Body Mist Sandalwood & Vetiver</h3>
+            <p>₹1295</p>
+            <button onclick="addToCart('Forest Essentials Mr. Vetiver', 'https://img.forestessentialsindia.com/pub/media/catalog/product/1/0/1084_body_mist_sandalwood_vetiver_50ml_front_copy.png',
+            1295)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Forest Essentials Mr. Vetiver" style="display: none;">
+                <button onclick="decreaseQuantity('Forest Essentials Mr. Vetiver', 1295)">-</button>
+                <span id="quantity-Forest Essentials Mr. Vetiver">0</span>
+                <button onclick="increaseQuantity('Forest Essentials Mr. Vetiver', 1295)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Titan Skinn Raw">
+             
+            <img src="https://m.media-amazon.com/images/I/61yZJiJvgoL.jpg" alt="Titan Skinn Raw" width = "300" height="200"> 
+            <h3>Titan Skinn Raw</h3>
+            <p>₹2795</p>
+            <button onclick="addToCart('Titan Skinn Raw', 'https://m.media-amazon.com/images/I/61yZJiJvgoL.jpg',
+            2795)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Titan Skinn Raw" style="display: none;">
+                <button onclick="decreaseQuantity('Titan Skinn Raw', 2795)">-</button>
+                <span id="quantity-Titan Skinn Raw">0</span>
+                <button onclick="increaseQuantity('Titan Skinn Raw', 2795)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Bombay Shaving Company Ocean Breeze">
+             
+            <img src="https://www.bombayshavingcompany.com/cdn/shop/files/1copy_1.webp?v=1724405920" alt="Bombay Shaving Company Ocean Breeze" width = "300" height="200"> 
+            <h3>Bombay Shaving Company Ocean Breeze</h3>
+            <p>₹795</p>
+            <button onclick="addToCart('Bombay Shaving Company Ocean Breeze', 'https://www.bombayshavingcompany.com/cdn/shop/files/1copy_1.webp?v=1724405920',
+            795)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Bombay Shaving Company Ocean Breeze" style="display: none;">
+                <button onclick="decreaseQuantity('Bombay Shaving Company Ocean Breeze', 795)">-</button>
+                <span id="quantity-Bombay Shaving Company Ocean Breeze">0</span>
+                <button onclick="increaseQuantity('Bombay Shaving Company Ocean Breeze', 795)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Denver Hamilton Imperial">
+             
+            <img src="https://m.media-amazon.com/images/I/51eGHoaKSlL.jpg" alt="Denver Hamilton Imperial" width = "300" height="200"> 
+            <h3>Denver Hamilton Imperial</h3>
+            <p>₹570</p>
+            <button onclick="addToCart('Denver Hamilton Imperial', 'https://m.media-amazon.com/images/I/51eGHoaKSlL.jpg',
+            570)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Denver Hamilton Imperial" style="display: none;">
+                <button onclick="decreaseQuantity('Denver Hamilton Imperial', 570)">-</button>
+                <span id="quantity-Denver Hamilton Imperial">0</span>
+                <button onclick="increaseQuantity('Denver Hamilton Imperial', 570)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="The Man Company Blanc">
+             
+            <img src="https://www.themancompany.com/cdn/shop/products/Blanc-120ml.jpg?v=1721113870" alt="The Man Company Blanc" width = "300" height="200"> 
+            <h3>The Man Company Blanc</h3>
+            <p>₹399</p>
+            <button onclick="addToCart('The Man Company Blanc', 'https://www.themancompany.com/cdn/shop/products/Blanc-120ml.jpg?v=1721113870',
+            399)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-The Man Company Blanc" style="display: none;">
+                <button onclick="decreaseQuantity('The Man Company Blanc', 399)">-</button>
+                <span id="quantity-The Man Company Blanc">0</span>
+                <button onclick="increaseQuantity('The Man Company Blanc', 399)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Wild Stone Code Iridium">
+             
+            <img src="https://codegrooming.com/cdn/shop/files/Iridium_b16af3bf-4811-4658-b484-1ff0a899f364_1024x1024.png?v=1713257081" alt="Wild Stone Code Iridium" width = "300" height="200"> 
+            <h3>Wild Stone Code Iridium</h3>
+            <p>₹295</p>
+            <button onclick="addToCart('Wild Stone Code Iridium', 'https://codegrooming.com/cdn/shop/files/Iridium_b16af3bf-4811-4658-b484-1ff0a899f364_1024x1024.png?v=1713257081',
+            295)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Wild Stone Code Iridium" style="display: none;">
+                <button onclick="decreaseQuantity('Wild Stone Code Iridium', 295)">-</button>
+                <span id="quantity-Wild Stone Code Iridium">0</span>
+                <button onclick="increaseQuantity('Wild Stone Code Iridium', 295)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Axe Signature Gold Dark Vanilla and Oud Wood">
+             
+            <img src="https://www.jiomart.com//images/product/240x240/491376504/axe-signature-gold-dark-vanilla-oud-wood-edt-perfume-for-men-80-ml-product-images-o491376504-p491376504-0-202203170722.jpg" alt="Axe Signature Gold Dark Vanilla and Oud Wood" width = "300" height="200"> 
+            <h3>Axe Signature Gold Dark Vanilla and Oud Wood</h3>
+            <p>₹500</p>
+            <button onclick="addToCart('Axe Signature Gold Dark Vanilla and Oud Wood', 'https://www.jiomart.com//images/product/240x240/491376504/axe-signature-gold-dark-vanilla-oud-wood-edt-perfume-for-men-80-ml-product-images-o491376504-p491376504-0-202203170722.jpg',
+            500)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Axe Signature Gold Dark Vanilla and Oud Wood" style="display: none;">
+                <button onclick="decreaseQuantity('Axe Signature Gold Dark Vanilla and Oud Wood', 500)">-</button>
+                <span id="quantity-Axe Signature Gold Dark Vanilla and Oud Wood">0</span>
+                <button onclick="increaseQuantity('Axe Signature Gold Dark Vanilla and Oud Wood', 500)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Beardo Godfather">
+             
+            <img src="https://beardo.in/cdn/shop/files/GodfatherPerfume100ml2160x2160.jpg?v=1693556902" alt="Beardo Godfather" width = "300" height="200"> 
+            <h3>Beardo Godfather</h3>
+            <p>₹1399</p>
+            <button onclick="addToCart('Beardo Godfather', 'https://beardo.in/cdn/shop/files/GodfatherPerfume100ml2160x2160.jpg?v=1693556902',
+            1399)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Beardo Godfather" style="display: none;">
+                <button onclick="decreaseQuantity('Beardo Godfather', 1399)">-</button>
+                <span id="quantity-Beardo Godfather">0</span>
+                <button onclick="increaseQuantity('Beardo Godfather', 1399)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Ustraa Scuba Cologne">
+             
+            <img src="https://www.allurecosmetics.in/cdn/shop/products/41117308904223819277_4_1120x.jpg?v=1680165032" alt="Ustraa Scuba Cologne" width = "300" height="200"> 
+            <h3>Ustraa Scuba Cologne</h3>
+            <p>₹799</p>
+            <button onclick="addToCart('Ustraa Scuba Cologne', 'https://www.allurecosmetics.in/cdn/shop/products/41117308904223819277_4_1120x.jpg?v=1680165032',
+            799)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Ustraa Scuba Cologne" style="display: none;">
+                <button onclick="decreaseQuantity('Ustraa Scuba Cologne', 799)">-</button>
+                <span id="quantity-Ustraa Scuba Cologne">0</span>
+                <button onclick="increaseQuantity('Ustraa Scuba Cologne', 799)">+</button>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

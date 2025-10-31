@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hair</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>DO'T FORGET TO TAKE CARE OF YOUR HAIR </h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Arata Intensive Hair Growth Serum">
+             
+            <img src="https://m.media-amazon.com/images/I/51-xIRoCjBL.jpg" alt="Arata Intensive Hair Growth Serum" width = "300" height="200"> 
+            <h3>Arata Intensive Hair Growth Serum</h3>
+            <p>₹489</p>
+            <button onclick="addToCart('Arata Intensive Hair Growth Serum', 'https://m.media-amazon.com/images/I/51-xIRoCjBL.jpg',
+            489)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Arata Intensive Hair Growth Serum" style="display: none;">
+                <button onclick="decreaseQuantity('Arata Intensive Hair Growth Serum', 489)">-</button>
+                <span id="quantity-Arata Intensive Hair Growth Serum">0</span>
+                <button onclick="increaseQuantity('Arata Intensive Hair Growth Serum', 489)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Forest Essentials Silkening Shampoo">
+             
+            <img src="https://img.forestessentialsindia.com/pub/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/9/7/9734_hair_cleanser_amla_honey___mulethi_200ml_sizes_7.jpg" alt="Forest Essentials Silkening Shampoo" width = "300" height="200"> 
+            <h3>Forest Essentials Silkening Shampoo</h3>
+            <p>₹1695</p>
+            <button onclick="addToCart('Forest Essentials Silkening Shampoo', 'https://img.forestessentialsindia.com/pub/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/9/7/9734_hair_cleanser_amla_honey___mulethi_200ml_sizes_7.jpg',
+            1695)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Forest Essentials Silkening Shampoo" style="display: none;">
+                <button onclick="decreaseQuantity('Forest Essentials Silkening Shampoo', 1695)">-</button>
+                <span id="quantity-Forest Essentials Silkening Shampoo">0</span>
+                <button onclick="increaseQuantity('Forest Essentials Silkening Shampoo', 1695)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Moxie Beauty On The Fly">
+             
+            <img src="https://rukminim2.flixcart.com/image/750/900/xif0q/hair-styling/a/k/3/hair-gel-10-on-the-fly-hair-finishing-stick-non-sticky-non-original-imah3wgggjgwm7eh.jpeg?q=20&crop=false" alt="Moxie Beauty On The Fly" width = "300" height="200"> 
+            <h3>Moxie Beauty On The Fly</h3>
+            <p>₹479</p>
+            <button onclick="addToCart('Moxie Beauty On The Fly', 'https://rukminim2.flixcart.com/image/750/900/xif0q/hair-styling/a/k/3/hair-gel-10-on-the-fly-hair-finishing-stick-non-sticky-non-original-imah3wgggjgwm7eh.jpeg?q=20&crop=false',
+            479)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Moxie Beauty On The Fly" style="display: none;">
+                <button onclick="decreaseQuantity('Moxie Beauty On The Fly', 479)">-</button>
+                <span id="quantity-Moxie Beauty On The Fly">0</span>
+                <button onclick="increaseQuantity('Moxie Beauty On The Fly', 479)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Bhringraj Hair Growth Oil">
+             
+            <img src="https://rukminim2.flixcart.com/image/850/1000/krdtlzk0/hair-oil/f/t/l/200-bhringraj-hair-oil-nature-leaf-original-imag56wy9hrqbna5.jpeg?q=20&crop=false" alt="Bhringraj Hair Growth Oil" width = "300" height="200"> 
+            <h3>Bhringraj Hair Growth Oil</h3>
+            <p>₹799</p>
+            <button onclick="addToCart('Bhringraj Hair Growth Oil', 'https://rukminim2.flixcart.com/image/850/1000/krdtlzk0/hair-oil/f/t/l/200-bhringraj-hair-oil-nature-leaf-original-imag56wy9hrqbna5.jpeg?q=20&crop=false',
+            799)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Bhringraj Hair Growth Oil" style="display: none;">
+                <button onclick="decreaseQuantity('Bhringraj Hair Growth Oil', 799)">-</button>
+                <span id="quantity-Bhringraj Hair Growth Oil">0</span>
+                <button onclick="increaseQuantity('Bhringraj Hair Growth Oil', 799)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Kama Ayurveda Healthy Hair Oil">
+             
+            <img src="https://m.media-amazon.com/images/I/612s5ey5ikL._AC_UF894,1000_QL80_.jpg" alt="Kama Ayurveda Healthy Hair Oil" width = "300" height="200"> 
+            <h3>Kama Ayurveda Healthy Hair Oil</h3>
+            <p>₹1595</p>
+            <button onclick="addToCart('Kama Ayurveda Healthy Hair Oil', 'https://m.media-amazon.com/images/I/612s5ey5ikL._AC_UF894,1000_QL80_.jpg',
+            1595)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Kama Ayurveda Healthy Hair Oil" style="display: none;">
+                <button onclick="decreaseQuantity('Kama Ayurveda Healthy Hair Oil', 1595)">-</button>
+                <span id="quantity-Kama Ayurveda Healthy Hair Oil">0</span>
+                <button onclick="increaseQuantity('Kama Ayurveda Healthy Hair Oil', 1595)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Soulflower Organic Shikakai Powder">
+             
+            <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.amazon.in%2FOrganic-Shikakai-Powder-Hair-Conditioner%2Fdp%2FB09LS32C9G&psig=AOvVaw3D_tIVG52MYSfEkkMdMOs9&ust=1729485128424000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOC_oKiQnIkDFQAAAAAdAAAAABAE" alt="Soulflower Organic Shikakai Powder" width = "300" height="200"> 
+            <h3>Soulflower Organic Shikakai Powder</h3>
+            <p>₹299</p>
+            <button onclick="addToCart('Soulflower Organic Shikakai Powder', 'https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.amazon.in%2FOrganic-Shikakai-Powder-Hair-Conditioner%2Fdp%2FB09LS32C9G&psig=AOvVaw3D_tIVG52MYSfEkkMdMOs9&ust=1729485128424000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCOC_oKiQnIkDFQAAAAAdAAAAABAE',
+            299)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Soulflower Organic Shikakai Powder" style="display: none;">
+                <button onclick="decreaseQuantity('Soulflower Organic Shikakai Powder', 299)">-</button>
+                <span id="quantity-Soulflower Organic Shikakai Powder">0</span>
+                <button onclick="increaseQuantity('Soulflower Organic Shikakai Powder', 299)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Earth Collective Natural Hair Shampoo">
+             
+            <img src="https://theearthcollective.in/cdn/shop/files/1-1_9ca439e1-d53e-4723-8a9d-2f2c426934fc_1080x.jpg?v=1717654604" alt="Earth Collective Natural Hair Shampoo" width = "300" height="200"> 
+            <h3>Earth Collective Natural Hair Shampoo</h3>
+            <p>₹399</p>
+            <button onclick="addToCart('Earth Collective Natural Hair Shampoo', 'https://theearthcollective.in/cdn/shop/files/1-1_9ca439e1-d53e-4723-8a9d-2f2c426934fc_1080x.jpg?v=1717654604',
+            399)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Earth Collective Natural Hair Shampoo" style="display: none;">
+                <button onclick="decreaseQuantity('Earth Collective Natural Hair Shampoo', 399)">-</button>
+                <span id="quantity-Earth Collective Natural Hair Shampoo">0</span>
+                <button onclick="increaseQuantity('Earth Collective Natural Hair Shampoo', 399)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Wow Skin Science Hair Fall Control Shampoo">
+             
+            <img src="https://m.media-amazon.com/images/I/61PqlOO5HkL.jpg" alt="Wow Skin Science Hair Fall Control Shampoo" width = "300" height="200"> 
+            <h3>Wow Skin Science Hair Fall Control Shampoo</h3>
+            <p>₹267</p>
+            <button onclick="addToCart('Wow Skin Science Hair Fall Control Shampoo', 'https://m.media-amazon.com/images/I/61PqlOO5HkL.jpg',
+            267)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Wow Skin Science Hair Fall Control Shampoo" style="display: none;">
+                <button onclick="decreaseQuantity('Wow Skin Science Hair Fall Control Shampoo', 267)">-</button>
+                <span id="quantity-Wow Skin Science Hair Fall Control Shampoo">0</span>
+                <button onclick="increaseQuantity('Wow Skin Science Hair Fall Control Shampoo', 267)">+</button>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

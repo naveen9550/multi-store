@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jwellery</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>JWELLERY</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Bracelet">
+             
+            <img src="https://ishhaara.com/cdn/shop/files/ishhaara-twisted-gold-men-s-bracelet-32621234815019.jpg?v=1710379282" alt="Bracelet" width = "300" height="200"> 
+            <h3>Bracelet</h3>
+            <p>₹2000</p>
+            <button onclick="addToCart('Bracelet', 'https://ishhaara.com/cdn/shop/files/ishhaara-twisted-gold-men-s-bracelet-32621234815019.jpg?v=1710379282',
+            2000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Bracelet" style="display: none;">
+                <button onclick="decreaseQuantity('Bracelet', 2000)">-</button>
+                <span id="quantity-Bracelet">0</span>
+                <button onclick="increaseQuantity('Bracelet', 2000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Pendant">
+             
+            <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.caratlane.com%2Fjewellery%2Ftexo-titanium-diamond-pendant-for-men-jp05372-1yp900.html&psig=AOvVaw2I7de7fBUM3VGqPiPLRGFu&ust=1729518650330000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCIDA-5uNnYkDFQAAAAAdAAAAABAE" alt="Pendant" width = "300" height="200"> 
+            <h3></h3>
+            <p>₹12,747</p>
+            <button onclick="addToCart('Pendant', 'https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.caratlane.com%2Fjewellery%2Ftexo-titanium-diamond-pendant-for-men-jp05372-1yp900.html&psig=AOvVaw2I7de7fBUM3VGqPiPLRGFu&ust=1729518650330000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCIDA-5uNnYkDFQAAAAAdAAAAABAE',
+            12,747)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Pendant" style="display: none;">
+                <button onclick="decreaseQuantity('Pendant', 12,747)">-</button>
+                <span id="quantity-Pendant">0</span>
+                <button onclick="increaseQuantity('Pendant', 12,747)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Signet Ring">
+             
+            <img src="https://mesmerizeindia.com/cdn/shop/products/r1_5dc9b8dc-b628-40ac-88c1-30d81146f6db.jpg?v=1718106117&width=1500" alt="Signet Ring" width = "300" height="200"> 
+            <h3>Signet Ring</h3>
+            <p>₹999</p>
+            <button onclick="addToCart('Signet Ring', 'https://mesmerizeindia.com/cdn/shop/products/r1_5dc9b8dc-b628-40ac-88c1-30d81146f6db.jpg?v=1718106117&width=1500',
+            999)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Signet Ring" style="display: none;">
+                <button onclick="decreaseQuantity('Signet Ring', 999)">-</button>
+                <span id="quantity-Signet Ring">0</span>
+                <button onclick="increaseQuantity('Signet Ring', 999)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Anklet">
+             
+            <img src="https://m.media-amazon.com/images/I/81O2i5fKaLL._AC_UY1100_.jpg" alt="Anklet" width = "300" height="200"> 
+            <h3>Anklet</h3>
+            <p>₹6000</p>
+            <button onclick="addToCart('Anklet', 'https://m.media-amazon.com/images/I/81O2i5fKaLL._AC_UY1100_.jpg',
+            6000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Anklet" style="display: none;">
+                <button onclick="decreaseQuantity('Anklet', 6000)">-</button>
+                <span id="quantity-Anklet">0</span>
+                <button onclick="increaseQuantity('Anklet', 6000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Brooch">
+             
+            <img src="https://m.media-amazon.com/images/I/61K50QGu-nL._AC_UY1100_.jpg" alt="Brooch" width = "300" height="200"> 
+            <h3>Brooch</h3>
+            <p>₹3000</p>
+            <button onclick="addToCart('Brooch', 'https://m.media-amazon.com/images/I/61K50QGu-nL._AC_UY1100_.jpg',
+            3000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Brooch" style="display: none;">
+                <button onclick="decreaseQuantity('Brooch', 3000)">-</button>
+                <span id="quantity-Brooch">0</span>
+                <button onclick="increaseQuantity('Brooch', 3000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Necklace">
+             
+            <img src="https://sehgalgold.com/wp-content/uploads/sites/444/2023/05/Z3-1.jpg" alt="Necklace" width = "300" height="200"> 
+            <h3>Necklace</h3>
+            <p>₹50000</p>
+            <button onclick="addToCart('Necklace', 'https://sehgalgold.com/wp-content/uploads/sites/444/2023/05/Z3-1.jpg',
+            50000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Necklace" style="display: none;">
+                <button onclick="decreaseQuantity('Necklace', 50000)">-</button>
+                <span id="quantity-Necklace">0</span>
+                <button onclick="increaseQuantity('Necklace', 50000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Earrings">
+             
+            <img src="https://m.media-amazon.com/images/I/81EHiyXVNOL._AC_UY1100_.jpg" alt="Earrings" width = "300" height="200"> 
+            <h3>Earrings</h3>
+            <p>₹3000</p>
+            <button onclick="addToCart('Earrings', 'https://m.media-amazon.com/images/I/81EHiyXVNOL._AC_UY1100_.jpg',
+            3000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Earrings" style="display: none;">
+                <button onclick="decreaseQuantity('Earrings', 3000)">-</button>
+                <span id="quantity-Earrings">0</span>
+                <button onclick="increaseQuantity('Earrings', 3000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Bangle">
+             
+            <img src="https://www.jiomart.com/images/product/original/rv3i2dp2z3/zeneme-antique-look-jewellery-gold-plated-traditional-bracelet-bangles-set-for-women-girls-mehndi-product-images-rv3i2dp2z3-0-202311260604.jpg?im=Resize=(1000,1000)" alt="Bangle" width = "300" height="200"> 
+            <h3>Bangle</h3>
+            <p>₹500</p>
+            <button onclick="addToCart('Bangle', 'https://www.jiomart.com/images/product/original/rv3i2dp2z3/zeneme-antique-look-jewellery-gold-plated-traditional-bracelet-bangles-set-for-women-girls-mehndi-product-images-rv3i2dp2z3-0-202311260604.jpg?im=Resize=(1000,1000)',
+            500)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Bangle" style="display: none;">
+                <button onclick="decreaseQuantity('Bangle', 500)">-</button>
+                <span id="quantity-Bangle">0</span>
+                <button onclick="increaseQuantity('Bangle', 500)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Nose Ring">
+             
+            <img src="https://abhooshan.com/cdn/shop/products/NPS07SNPS35S-SF-01-STERLING-SILVER-GOLD-PLATED-NOSE-RINGS_710edfb0-dea7-404c-8af4-cd5d71d10330.jpg?v=1706001180" alt="Nose Ring" width = "300" height="200"> 
+            <h3>Nose Ring</h3>
+            <p>₹300</p>
+            <button onclick="addToCart('Nose Ring', 'https://abhooshan.com/cdn/shop/products/NPS07SNPS35S-SF-01-STERLING-SILVER-GOLD-PLATED-NOSE-RINGS_710edfb0-dea7-404c-8af4-cd5d71d10330.jpg?v=1706001180',
+            300)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Nose Ring" style="display: none;">
+                <button onclick="decreaseQuantity('Nose Ring', 300)">-</button>
+                <span id="quantity-Nose Ring">0</span>
+                <button onclick="increaseQuantity('Nose Ring', 300)">+</button>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'fooods.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

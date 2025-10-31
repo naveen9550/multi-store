@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mens</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>MENS FASHION</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Shirt">
+             
+            <img src="https://images-cdn.ubuy.co.in/64d68cde21510727a7665060-men-s-cotton-cowboy-denim-shirt-snap.jpg" alt="Shirt" width = "300" height="200"> 
+            <h3>Shirt</h3>
+            <p>₹300</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Shirt', 'https://images-cdn.ubuy.co.in/64d68cde21510727a7665060-men-s-cotton-cowboy-denim-shirt-snap.jpg',
+            300)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Shirt" style="display: none;">
+                <button onclick="decreaseQuantity('Shirt', 300)">-</button>
+                <span id="quantity-Shirt">0</span>
+                <button onclick="increaseQuantity('Shirt', 300)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="T-shirt">
+             
+            <img src="https://studentprojects.gteckannur.com/vishnuppddm3/wp-content/uploads/2024/06/tt.jpg" alt="T-shirt" width = "300" height="200"> 
+            <h3>T-shirt</h3>
+            <p>₹200</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('T-shirt', 'https://studentprojects.gteckannur.com/vishnuppddm3/wp-content/uploads/2024/06/tt.jpg',
+            200)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-T-shirt" style="display: none;">
+                <button onclick="decreaseQuantity('T-shirt', 200)">-</button>
+                <span id="quantity-T-shirt">0</span>
+                <button onclick="increaseQuantity('T-shirt', 200)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Sweatwear">
+             
+            <img src="https://statusquo.in/cdn/shop/products/SQ-FK-22823-WHITE_SAPHIRE_0001_2_8bda298e-d9b4-48cb-856c-8f61c5b6e59a.jpg?v=1660742500" alt="Sweatwear" width = "300" height="200"> 
+            <h3>Sweatwear</h3>
+            <p>₹1000</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Sweatwear', 'https://statusquo.in/cdn/shop/products/SQ-FK-22823-WHITE_SAPHIRE_0001_2_8bda298e-d9b4-48cb-856c-8f61c5b6e59a.jpg?v=1660742500',
+            1000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Sweatwear" style="display: none;">
+                <button onclick="decreaseQuantity('Sweatwear', 1000)">-</button>
+                <span id="quantity-Sweatwear">0</span>
+                <button onclick="increaseQuantity('Sweatwear', 1000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Hoodies">
+             
+            <img src="https://images-eu.ssl-images-amazon.com/images/I/71rmM69WmmL._AC_SR462,693_.jpg" alt="Hoodies" width = "300" height="200"> 
+            <h3>Hoodies</h3>
+            <p>₹549</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Hoodies', 'https://images-eu.ssl-images-amazon.com/images/I/71rmM69WmmL._AC_SR462,693_.jpg',
+            549)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Hoodies" style="display: none;">
+                <button onclick="decreaseQuantity('Hoodies', 549)">-</button>
+                <span id="quantity-Hoodies">0</span>
+                <button onclick="increaseQuantity('Hoodies', 549)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Blazzer">
+             
+            <img src="https://5.imimg.com/data5/SJ/WT/MY-43102754/stylish-blazers-for-men-4-500x500.jpg" alt="Blazzer" width = "300" height="200"> 
+            <h3>Blazzer</h3>
+            <p>₹1999</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>>
+                </select>
+            </div>
+            <button onclick="addToCart('Blazzer', 'https://5.imimg.com/data5/SJ/WT/MY-43102754/stylish-blazers-for-men-4-500x500.jpg',
+            1999)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Blazzer" style="display: none;">
+                <button onclick="decreaseQuantity('Blazzer', 1999)">-</button>
+                <span id="quantity-Blazzer">0</span>
+                <button onclick="increaseQuantity('Blazzer', 1999)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Jeans Pant">
+             
+            <img src="https://www.textileinfomedia.com/img/aucw/mens-jeans-pant-full.jpg" alt="Jeans Pant" width = "300" height="200"> 
+            <h3>Jeans Pant</h3>
+            <p>₹400</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Jeans Pant', 'https://www.textileinfomedia.com/img/aucw/mens-jeans-pant-full.jpg',
+            400)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Jeans Pant" style="display: none;">
+                <button onclick="decreaseQuantity('Jeans Pant', 400)">-</button>
+                <span id="quantity-Jeans Pant">0</span>
+                <button onclick="increaseQuantity('Jeans Pant', 400)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Formal wear">
+             
+            <img src="https://assets.ajio.com/medias/sys_master/root/20231012/09QC/652814d4ddf779151937d22b/-473Wx593H-469514964-blue-MODEL.jpg" alt="Formal wear" width = "300" height="200"> 
+            <h3>Formal wear</h3>
+            <p>₹800</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Formal wear', 'https://assets.ajio.com/medias/sys_master/root/20231012/09QC/652814d4ddf779151937d22b/-473Wx593H-469514964-blue-MODEL.jpg',
+            800)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Formal wear" style="display: none;">
+                <button onclick="decreaseQuantity('Formal wear', 800)">-</button>
+                <span id="quantity-Formal wear">0</span>
+                <button onclick="increaseQuantity('Formal wear', 800)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Chinos">
+             
+            <img src="https://www.beyoung.in/api/cache/catalog/products/new_chinos_update_image_23_9_2022/wood_brown_chinos_for_men_base_05_06_2023_700x933.jpg" alt="Chinos" width = "300" height="200"> 
+            <h3>Chinos</h3>
+            <p>₹998</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Chinos', 'https://www.beyoung.in/api/cache/catalog/products/new_chinos_update_image_23_9_2022/wood_brown_chinos_for_men_base_05_06_2023_700x933.jpg',
+            998)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Chinos" style="display: none;">
+                <button onclick="decreaseQuantity('Chinos', 998)">-</button>
+                <span id="quantity-Chinos">0</span>
+                <button onclick="increaseQuantity('Chinos', 998)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Shorts">
+             
+            <img src="https://assets.myntassets.com/w_412,q_60,dpr_2,fl_progressive/assets/images/30282682/2024/7/20/0cebfff0-1b3b-4f42-8af3-25f9e326cb4d1721451959373StyleCastMenCargoShorts1.jpg" alt="Shorts" width = "300" height="200"> 
+            <h3>Shorts</h3>
+            <p>₹299</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Shorts', 'https://assets.myntassets.com/w_412,q_60,dpr_2,fl_progressive/assets/images/30282682/2024/7/20/0cebfff0-1b3b-4f42-8af3-25f9e326cb4d1721451959373StyleCastMenCargoShorts1.jpg',
+            299)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Shorts" style="display: none;">
+                <button onclick="decreaseQuantity('Shorts', 299)">-</button>
+                <span id="quantity-Shorts">0</span>
+                <button onclick="increaseQuantity('Shorts', 299)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Cargos">
+             
+            <img src="https://5.imimg.com/data5/GA/IN/MY-2073259/direct-men-27s-military-cargo-pants-cotton-straight-fit-casual-tatical-trousers-plus-size-6-pockets.jpeg" alt="Cargos" width = "300" height="200"> 
+            <h3>Cargos</h3>
+            <p>₹500</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Cargos', 'https://5.imimg.com/data5/GA/IN/MY-2073259/direct-men-27s-military-cargo-pants-cotton-straight-fit-casual-tatical-trousers-plus-size-6-pockets.jpeg',
+            500)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Cargos" style="display: none;">
+                <button onclick="decreaseQuantity('Cargos', 500)">-</button>
+                <span id="quantity-Cargos">0</span>
+                <button onclick="increaseQuantity('Cargos', 500)">+</button>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            let size = document.getElementById('size').value;
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

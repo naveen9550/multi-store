@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order History</title>
+    <link rel="stylesheet" href="order-history.css">
+</head>
+<body>
+
+    <h1>Order History</h1>
+    <div id="order-history-container"></div>
+
+    <div class="history-actions">
+        <button onclick="goToHome()">Go to Home</button>
+        <button onclick="clearHistory()" style="background-color: red; color: white;">Clear History</button>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            displayOrderHistory();
+        });
+
+        function displayOrderHistory() {
+            const orders = JSON.parse(localStorage.getItem('orderHistory')) || [];
+            const orderHistoryContainer = document.getElementById('order-history-container');
+            orderHistoryContainer.innerHTML = '';
+
+            // Retrieve user details from local storage
+            
+            const userEmail = localStorage.getItem('email') || 'N/A';
+            const userPhone = localStorage.getItem('mobile') || 'N/A'; // Get mobile number from local storage
+
+            if (orders.length === 0) {
+                orderHistoryContainer.innerHTML = '<p>No orders found.</p>';
+                return;
+            }
+
+            orders.forEach((order, index) => {
+                const orderElement = document.createElement('div');
+                orderElement.className = 'order-item';
+                orderElement.innerHTML = `
+                    <h3>Order #${index + 1}</h3>
+                    <p>Date: ${order.date}</p>
+                    <p>Total Price: ₹${order.total}</p>
+                    <h4>User Details:</h4>
+                    
+                    <p>Email: ${userEmail}</p>
+                    <p>Phone: ${userPhone}</p>
+                    <h4>Items:</h4>
+                    <ul>
+                        ${order.items.map(item => `<li>${item.name} - ₹${item.price} x ${item.quantity}</li>`).join('')}
+                    </ul>
+                `;
+                orderHistoryContainer.appendChild(orderElement);
+            });
+        }
+
+        function clearHistory() {
+            localStorage.removeItem('orderHistory'); // Remove order history from local storage
+            displayOrderHistory(); // Refresh the displayed order history
+        }
+
+        function goToHome() {
+            window.location.href = 'main.html'; // Redirect to main page
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>PIZZA MAKES ANYTHING POSSIBLE</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Corn Pizza">
+             
+            <img src="https://api.pizzahut.io/v1/content/en-in/in-1/images/pizza/corn.f8baa08ad7f607f1de30f96bb9245b50.1.jpg" alt="Corn Pizza" width = "300" height="200"> 
+            <h3>Corn Pizza</h3>
+            <p>₹90</p>
+            <button onclick="addToCart('Corn Pizza', 'https://api.pizzahut.io/v1/content/en-in/in-1/images/pizza/corn.f8baa08ad7f607f1de30f96bb9245b50.1.jpg',
+            90)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Corn Pizza" style="display: none;">
+                <button onclick="decreaseQuantity('Corn Pizza', 90)">-</button>
+                <span id="quantity-Corn Pizza">0</span>
+                <button onclick="increaseQuantity('Corn Pizza', 90)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Chicken Pizza">
+             
+            <img src="https://5.imimg.com/data5/QU/JL/GLADMIN-69655639/1.png" alt="Chicken Pizza" width = "300" height="200"> 
+            <h3>Chicken Pizza</h3>
+            <p>₹200</p>
+            <button onclick="addToCart('Chicken Pizza', 'https://5.imimg.com/data5/QU/JL/GLADMIN-69655639/1.png',
+            200)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Chicken Pizza" style="display: none;">
+                <button onclick="decreaseQuantity('Chicken Pizza', 200)">-</button>
+                <span id="quantity-Chicken Pizza">0</span>
+                <button onclick="increaseQuantity('Chicken Pizza', 200)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Mutton Pizza">
+            <img src="https://www.dominos.co.in/files/items/Pepper_Barbeque_&_Onion.jpg" alt="Mutton Pizza" width = "300" height="200">
+            <h3>Mutton Pizza</h3>
+            <p>₹400</p>
+            <button onclick="addToCart('Mutton Pizza', 'https://www.dominos.co.in/files/items/Pepper_Barbeque_&_Onion.jpg',
+            400)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Mutton Pizza" style="display: none;">
+                <button onclick="decreaseQuantity('Mutton Pizza', 400)">-</button>
+                <span id="quantity-Mutton Pizza">0</span>
+                <button onclick="increaseQuantity('Mutton Pizza', 400)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Chicken cheese Pizza">
+            <img src="https://media-assets.swiggy.com/swiggy/image/upload/f_auto,q_auto,fl_lossy/pd58tuljh1jskcucwnqq" alt="Chicken cheese Pizza" width = "300" height="200">
+            <h3>Chicken cheese Pizza</h3>
+            <p>₹400</p>
+            <button onclick="addToCart('Chicken cheese Pizza', 'https://media-assets.swiggy.com/swiggy/image/upload/f_auto,q_auto,fl_lossy/pd58tuljh1jskcucwnqq',
+            40)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Chicken cheese Pizza" style="display: none;">
+                <button onclick="decreaseQuantity('Chicken cheese Pizza', 400)">-</button>
+                <span id="quantity-Chicken cheese Pizza">0</span>
+                <button onclick="increaseQuantity('Chicken cheese Pizza', 400)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Chicken keema Pizza">
+            <img src="https://www.dominos.co.in/files/items/Pepper_Barbeque_&_Onion.jpg" alt="Chicken keema Pizza" width = "300" height="200">
+            <h3>Chicken keema Pizza</h3>
+            <p>₹350</p>
+            <button onclick="addToCart('Chicken keema Pizza', 'https://www.dominos.co.in/files/items/Pepper_Barbeque_&_Onion.jpg',
+             350)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Chicken keema Pizza" style="display: none;">
+                <button onclick="decreaseQuantity('Chicken keema Pizza', 350)">-</button>
+                <span id="quantity-Chicken keema Pizza">0</span>
+                <button onclick="increaseQuantity('Chicken keema Pizza', 350)">+</button>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

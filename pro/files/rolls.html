@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rolls</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>NOTHING IS BETTER THAN  A ROLL</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Chicken Roll">
+             
+            <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2024/02/chicken-kathi-roll-chicken-frankie.jpg" alt="Chicken Roll" width = "300" height="200"> 
+            <h3>Chicken Roll</h3>
+            <p>₹120</p>
+            <button onclick="addToCart('Chicken Roll', 'https://www.indianhealthyrecipes.com/wp-content/uploads/2024/02/chicken-kathi-roll-chicken-frankie.jpg',
+            120)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Chicken Roll" style="display: none;">
+                <button onclick="decreaseQuantity('Chicken Roll', 120)">-</button>
+                <span id="quantity-Chicken Roll">0</span>
+                <button onclick="increaseQuantity('Chicken Roll', 120)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Mutton Roll">
+             
+            <img src="https://i.ytimg.com/vi/Q8K4vTQ50jA/maxresdefault.jpg" alt="Mutton Roll" width = "300" height="200"> 
+            <h3>Mutton Roll</h3>
+            <p>₹150</p>
+            <button onclick="addToCart('Mutton Roll', 'https://i.ytimg.com/vi/Q8K4vTQ50jA/maxresdefault.jpg',
+            150)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Mutton Roll" style="display: none;">
+                <button onclick="decreaseQuantity('Mutton Roll', 150)">-</button>
+                <span id="quantity-Mutton Roll">0</span>
+                <button onclick="increaseQuantity('Mutton Roll', 150)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Panner Roll">
+            <img src="https://spicecravings.com/wp-content/uploads/2020/12/Paneer-kathi-Roll-Featured-1.jpg" alt="Panner Roll" width = "300" height="200">
+            <h3>Panner Roll</h3>
+            <p>₹100</p>
+            <button onclick="addToCart('Panner Roll', 'https://spicecravings.com/wp-content/uploads/2020/12/Paneer-kathi-Roll-Featured-1.jpg',
+            100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Panner Roll" style="display: none;">
+                <button onclick="decreaseQuantity('Panner Roll', 100)">-</button>
+                <span id="quantity-Panner Roll">0</span>
+                <button onclick="increaseQuantity('Panner Roll', 100)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Veg Roll">
+            <img src="https://thumbs.dreamstime.com/b/street-style-veg-schezwan-aloo-frankie-roll-street-style-veg-schezwan-aloo-frankie-roll-schezwan-cuisine-asia-chinese-cuisine-126780344.jpg" alt="Veg Roll" width = "300" height="200">
+            <h3>Veg Roll</h3>
+            <p>₹80</p>
+            <button onclick="addToCart('Veg Roll', 'https://thumbs.dreamstime.com/b/street-style-veg-schezwan-aloo-frankie-roll-street-style-veg-schezwan-aloo-frankie-roll-schezwan-cuisine-asia-chinese-cuisine-126780344.jpg',
+            80)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Veg Roll" style="display: none;">
+                <button onclick="decreaseQuantity('Veg Roll', 80)">-</button>
+                <span id="quantity-Veg Roll">0</span>
+                <button onclick="increaseQuantity('Veg Roll', 80)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Spring Roll">
+            <img src="https://st.depositphotos.com/1804893/5178/i/450/depositphotos_51788817-stock-photo-spring-roll.jpg" alt="Spring Roll" width = "300" height="200">
+            <h3>Spring Roll</h3>
+            <p>₹70</p>
+            <button onclick="addToCart('Spring Roll', 'https://st.depositphotos.com/1804893/5178/i/450/depositphotos_51788817-stock-photo-spring-roll.jpg',
+             70)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Spring Roll" style="display: none;">
+                <button onclick="decreaseQuantity('Spring Roll', 70)">-</button>
+                <span id="quantity-Spring Roll">0</span>
+                <button onclick="increaseQuantity('Spring Roll', 70)">+</button>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

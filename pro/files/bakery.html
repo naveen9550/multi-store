@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>EXPLORE BAKERY PRODUCTS</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Egg Puffs">
+             
+            <img src="https://www.pavaniskitchen.com/wp-content/uploads/2023/04/egg-puffs.jpg" alt="Egg Puffs" width = "300" height="200"> 
+            <h3>Egg Puffs</h3>
+            <p>₹25</p>
+            <button onclick="addToCart('Egg Puffs', 'https://www.pavaniskitchen.com/wp-content/uploads/2023/04/egg-puffs.jpg',
+            25)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Egg Puffs" style="display: none;">
+                <button onclick="decreaseQuantity('PEgg Puffs', 25)">-</button>
+                <span id="quantity-Egg Puffs">0</span>
+                <button onclick="increaseQuantity('Egg Puffs', 25)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Chicken Puffs">
+             
+            <img src="https://cakebee.in/cdn/shop/products/ChickenPuffs.jpg?v=1678434495" alt="Chicken Puffs" width = "300" height="200"> 
+            <h3>Chicken Puffs</h3>
+            <p>₹30</p>
+            <button onclick="addToCart('Chicken Puffs', 'https://cakebee.in/cdn/shop/products/ChickenPuffs.jpg?v=1678434495',
+            30)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Chicken Puffs" style="display: none;">
+                <button onclick="decreaseQuantity('Chicken Puffs', 30)">-</button>
+                <span id="quantity-Chicken Puffs">0</span>
+                <button onclick="increaseQuantity('Chicken Puffs', 30)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Veg Puffs">
+            <img src="https://gangabakers.com/wp-content/uploads/2019/10/8530889880_267c2d8a49_z-e1710572160909.jpg" alt="Veg Puffs" width = "300" height="200">
+            <h3>Veg Puffs</h3>
+            <p>₹20</p>
+            <button onclick="addToCart('Veg Puffs', 'https://gangabakers.com/wp-content/uploads/2019/10/8530889880_267c2d8a49_z-e1710572160909.jpg',
+            20)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Veg Puffs" style="display: none;">
+                <button onclick="decreaseQuantity('Veg Puffs', 20)">-</button>
+                <span id="quantity-Veg Puffs">0</span>
+                <button onclick="increaseQuantity('Veg Puffs', 20)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Bakery Bread">
+            <img src="https://5.imimg.com/data5/YH/NH/DU/SELLER-96238205/download-bread-png-clipart-png-500x500.png" alt="Bakery Bread" width = "300" height="200">
+            <h3>Bakery Bread</h3>
+            <p>₹80/kg</p>
+            <button onclick="addToCart('Bakery Bread', 'https://5.imimg.com/data5/YH/NH/DU/SELLER-96238205/download-bread-png-clipart-png-500x500.png',
+            80)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Bakery Bread" style="display: none;">
+                <button onclick="decreaseQuantity('Bakery Bread', 80)">-</button>
+                <span id="quantity-Bakery Bread">0</span>
+                <button onclick="increaseQuantity('Bakery Bread', 80)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Donuts">
+            <img src="https://cdn.pixabay.com/photo/2023/04/15/11/58/donuts-7927510_640.jpg" alt="Donuts" width = "300" height="200">
+            <h3>Donuts</h3>
+            <p>₹60/</p>
+            <button onclick="addToCart('Donuts', 'https://cdn.pixabay.com/photo/2023/04/15/11/58/donuts-7927510_640.jpg',
+             70)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Donuts" style="display: none;">
+                <button onclick="decreaseQuantity('Donuts', 70)">-</button>
+                <span id="quantity-Donuts">0</span>
+                <button onclick="increaseQuantity('Donuts', 70)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Butterskotch Cakes">
+            <img src="https://www.onlinedelivery.in/images/detailed/33/52f7136b-dd97-4cd8-9b03-540f5c5404b3.jpg" alt="Butterskotch Cakes" width = "300" height="200">
+            <h3>Butterskotch Cakes</h3>
+            <p>₹400/kg</p>
+            <button onclick="addToCart('Butterskotch Cakes', 'https://www.onlinedelivery.in/images/detailed/33/52f7136b-dd97-4cd8-9b03-540f5c5404b3.jpg',
+             400)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Butterskotch Cakes" style="display: none;">
+                <button onclick="decreaseQuantity('Butterskotch Cakes', 400)">-</button>
+                <span id="quantity-Butterskotch Cakes">0</span>
+                <button onclick="increaseQuantity('Butterskotch Cakes', 400)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Butterskotch Cakes">
+            <img src="https://www.onlinedelivery.in/images/detailed/33/52f7136b-dd97-4cd8-9b03-540f5c5404b3.jpg" alt="Butterskotch Cakes" width = "300" height="200">
+            <h3>Butterskotch Cakes(Eggless)</h3>
+            <p>₹500/kg</p>
+            <button onclick="addToCart('Butterskotch Cakes', 'https://www.onlinedelivery.in/images/detailed/33/52f7136b-dd97-4cd8-9b03-540f5c5404b3.jpg',
+             500)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Butterskotch Cakes" style="display: none;">
+                <button onclick="decreaseQuantity('Butterskotch Cakes', 500)">-</button>
+                <span id="quantity-Butterskotch Cakes">0</span>
+                <button onclick="increaseQuantity('Butterskotch Cakes', 500)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Cupcake">
+            <img src="https://www.allrecipes.com/thmb/i9KCEbxUGQ1Sa4F7Gts7SGBOpoM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/157877-vanilla-cupcakes-ddmfs-4X3-0397-59653731be1d4769969698e427d7f5bc.jpg" alt="Cupcake" width = "300" height="200">
+            <h3>Cupcake</h3>
+            <p>₹30</p>
+            <button onclick="addToCart('Cupcake', 'https://www.allrecipes.com/thmb/i9KCEbxUGQ1Sa4F7Gts7SGBOpoM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/157877-vanilla-cupcakes-ddmfs-4X3-0397-59653731be1d4769969698e427d7f5bc.jpg',
+             30)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Cupcake" style="display: none;">
+                <button onclick="decreaseQuantity('Cupcake', 30)">-</button>
+                <span id="quantity-Cupcake">0</span>
+                <button onclick="increaseQuantity('Cupcake', 30)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Samosa">
+            <img src="https://t4.ftcdn.net/jpg/05/11/08/05/360_F_511080597_NvqjRdezlARSQHy4VpAKFvUVTEeGdlLy.jpg" alt="Samosa" width = "300" height="200">
+            <h3>Samosa</h3>
+            <p>₹10</p>
+            <button onclick="addToCart('Samosa', 'https://t4.ftcdn.net/jpg/05/11/08/05/360_F_511080597_NvqjRdezlARSQHy4VpAKFvUVTEeGdlLy.jpg',
+             10)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Samosa" style="display: none;">
+                <button onclick="decreaseQuantity('Samosa', 10)">-</button>
+                <span id="quantity-Samosa">0</span>
+                <button onclick="increaseQuantity('Samosa', 10)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Cookies">
+            <img src="https://img.freepik.com/free-photo/delicious-cookies-arrangement_23-2150707201.jpg" alt="Cookies" width = "300" height="200">
+            <h3>Cookies</h3>
+            <p>₹70/kg</p>
+            <button onclick="addToCart('Cookies', 'https://img.freepik.com/free-photo/delicious-cookies-arrangement_23-2150707201.jpg',
+             70)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Cookies" style="display: none;">
+                <button onclick="decreaseQuantity('Cookies', 70)">-</button>
+                <span id="quantity-Cookies">0</span>
+                <button onclick="increaseQuantity('Cookies', 70)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Desserts">
+            <img src="https://media.istockphoto.com/id/497959594/photo/fresh-cakes.jpg?s=612x612&w=0&k=20&c=T1vp7QPbg6BY3GE-qwg-i_SqVpstyHBMIwnGakdTTek=" alt="Desserts" width = "300" height="200">
+            <h3>Desserts</h3>
+            <p>₹60</p>
+            <button onclick="addToCart('Desserts', 'https://media.istockphoto.com/id/497959594/photo/fresh-cakes.jpg?s=612x612&w=0&k=20&c=T1vp7QPbg6BY3GE-qwg-i_SqVpstyHBMIwnGakdTTek=',
+             60)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Desserts" style="display: none;">
+                <button onclick="decreaseQuantity('Desserts', 60)">-</button>
+                <span id="quantity-Desserts">0</span>
+                <button onclick="increaseQuantity('Desserts', 60)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Muffins">
+            <img src="https://www.tasteofhome.com/wp-content/uploads/2018/01/Chocolate-Chip-Muffins_EXPS_TOHAM21_11638_B12_04_1b-1.jpg" alt="Muffins" width = "300" height="200">
+            <h3>Muffins</h3>
+            <p>₹80/kg</p>
+            <button onclick="addToCart('Muffins', 'https://www.tasteofhome.com/wp-content/uploads/2018/01/Chocolate-Chip-Muffins_EXPS_TOHAM21_11638_B12_04_1b-1.jpg',
+             80)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Muffins" style="display: none;">
+                <button onclick="decreaseQuantity('Muffins', 80)">-</button>
+                <span id="quantity-Muffins">0</span>
+                <button onclick="increaseQuantity('Muffins', 80)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Brownies">
+            <img src="https://media.istockphoto.com/id/168731372/photo/fresh-homemade-chocolate-brownie.jpg?s=612x612&w=0&k=20&c=DOWddwc5EBO7gedFIL7SC5absmtACBOefRRc8YLyh-w=" alt="Brownies" width = "300" height="200">
+            <h3>Brownies</h3>
+            <p>₹100/kg</p>
+            <button onclick="addToCart('Brownies', 'https://media.istockphoto.com/id/168731372/photo/fresh-homemade-chocolate-brownie.jpg?s=612x612&w=0&k=20&c=DOWddwc5EBO7gedFIL7SC5absmtACBOefRRc8YLyh-w=',
+             100)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Brownies" style="display: none;">
+                <button onclick="decreaseQuantity('Brownies', 100)">-</button>
+                <span id="quantity-Brownies">0</span>
+                <button onclick="increaseQuantity('Brownies', 100)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Dhudpeda">
+            <img src="https://www.anandsweets.in/cdn/shop/products/Doodhpeda.png?v=1713442264&width=1946" alt="Dhudpeda" width = "300" height="200">
+            <h3>Dhudpeda</h3>
+            <p>₹40/kg</p>
+            <button onclick="addToCart('Dhudpeda', 'https://www.anandsweets.in/cdn/shop/products/Doodhpeda.png?v=1713442264&width=1946',
+             40)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Dhudpeda" style="display: none;">
+                <button onclick="decreaseQuantity('Dhudpeda', 40)">-</button>
+                <span id="quantity-Dhudpeda">0</span>
+                <button onclick="increaseQuantity('Dhudpeda', 40)">+</button>
+            </div>
+        </div>
+         
+         
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

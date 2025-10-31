@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation</title>
+    <link rel="stylesheet" href="confirmation.css">
+</head>
+<body>
+
+    <h1>Order Confirmation</h1>
+    <div id="confirmation-message"></div>
+    <div class="total-price"></div>
+    <button onclick="goToHome()">Go to Home</button>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Retrieve total price from local storage and display
+            const totalPrice = localStorage.getItem('totalPrice') || 0;
+            document.querySelector('.total-price').innerHTML = `Your total amount is: ₹${totalPrice}`;
+            document.getElementById('confirmation-message').textContent = 'Thank you for your order! Your payment was successful.';
+            
+            // Clear cart and totalPrice from local storage
+            localStorage.removeItem('cart');
+            localStorage.removeItem('totalPrice');
+        });
+
+        function goToHome() {
+            window.location.href = 'main.html'; // Redirect to main page
+        }
+    </script>
+</body>
+</html>

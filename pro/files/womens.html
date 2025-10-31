@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Womens</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>WOMENS FASHION</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Saree">
+             
+            <img src="https://firsthub.in/public/uploads/all/glgwdbclaUGenlPryWnvY6oQgNw97dOGUVfrG40L.jpg" alt="Saree" width = "300" height="200"> 
+            <h3>Saree</h3>
+            <p>₹1495</p>
+            <button onclick="addToCart('Saree', 'https://firsthub.in/public/uploads/all/glgwdbclaUGenlPryWnvY6oQgNw97dOGUVfrG40L.jpg',
+            1495)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Saree" style="display: none;">
+                <button onclick="decreaseQuantity('Saree', 1495)">-</button>
+                <span id="quantity-Saree">0</span>
+                <button onclick="increaseQuantity('Saree', 1495)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Kurti">
+             
+            <img src="https://ethnicgarment.com/wp-content/uploads/2024/04/NEW-ARRIVAL-RAYON-FOIL-PRINTED-ALIA-CUT-ONLY-KURTI-PARTY-WEAR-WHOLESALE-PRICE-ETHNIC-GARMENT-5.jpeg" alt="Kurti" width = "300" height="200"> 
+            <h3>Kurti</h3>
+            <p>₹695</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Kurti', 'https://ethnicgarment.com/wp-content/uploads/2024/04/NEW-ARRIVAL-RAYON-FOIL-PRINTED-ALIA-CUT-ONLY-KURTI-PARTY-WEAR-WHOLESALE-PRICE-ETHNIC-GARMENT-5.jpeg',
+            695)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Kurti" style="display: none;">
+                <button onclick="decreaseQuantity('Kurti', 695)">-</button>
+                <span id="quantity-Kurti">0</span>
+                <button onclick="increaseQuantity('Kurti', 695)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Lehenga">
+             
+            <img src="https://anuna.com/images/detailed/64/AD-2065__1_.jpg" alt="Lehenga" width = "300" height="200"> 
+            <h3>Lehenga</h3>
+            <p>₹600</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Lehenga', 'https://anuna.com/images/detailed/64/AD-2065__1_.jpg',
+            600)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Lehenga" style="display: none;">
+                <button onclick="decreaseQuantity('Lehenga', 600)">-</button>
+                <span id="quantity-Lehenga">0</span>
+                <button onclick="increaseQuantity('Lehenga', 600)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Anarkali">
+             
+            <img src="https://justsalwars.com/cdn/shop/products/peacock-blue-colour-anarkali-suit-set-just-salwars-761185.jpg?v=1682377353" alt="Anarkali" width = "300" height="200"> 
+            <h3>Anarkali</h3>
+            <p>₹4745</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Anarkali', 'https://justsalwars.com/cdn/shop/products/peacock-blue-colour-anarkali-suit-set-just-salwars-761185.jpg?v=1682377353',
+            4745)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Anarkali" style="display: none;">
+                <button onclick="decreaseQuantity('Anarkali', 4745)">-</button>
+                <span id="quantity-Anarkali">0</span>
+                <button onclick="increaseQuantity('Anarkali', 4745)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Salwar Kameez">
+             
+            <img src="https://www.alizia.in/cdn/shop/products/Picture1_c50690c8-8ea7-47bb-8ceb-5582dca20b5b.png?v=1674971923&width=1445" alt="Salwar Kameez" width = "300" height="200"> 
+            <h3>Salwar Kameez</h3>
+            <p>₹2250</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>>
+                </select>
+            </div>
+            <button onclick="addToCart('Salwar Kameez', 'https://www.alizia.in/cdn/shop/products/Picture1_c50690c8-8ea7-47bb-8ceb-5582dca20b5b.png?v=1674971923&width=1445',
+            2250)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Salwar Kameez" style="display: none;">
+                <button onclick="decreaseQuantity('Salwar Kameez', 2250)">-</button>
+                <span id="quantity-Salwar Kameez">0</span>
+                <button onclick="increaseQuantity('Salwar Kameez', 2250)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Palazzo Pants">
+             
+            <img src="https://images.meesho.com/images/products/269682318/g6lic_512.webp" alt="Palazzo Pants" width = "300" height="200"> 
+            <h3>Palazzo Pants</h3>
+            <p>₹398</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Palazzo Pants', 'https://images.meesho.com/images/products/269682318/g6lic_512.webp',
+            398)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Palazzo Pants" style="display: none;">
+                <button onclick="decreaseQuantity('Palazzo Pants', 398)">-</button>
+                <span id="quantity-Palazzo Pants">0</span>
+                <button onclick="increaseQuantity('Palazzo Pants', 398)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Churidar">
+             
+            <img src="https://5.imimg.com/data5/SV/OV/LG/SELLER-12527517/ladies-32-e-500x500.jpg" alt="Churidar" width = "300" height="200"> 
+            <h3>Churidar</h3>
+            <p>₹300</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Churidar', 'https://5.imimg.com/data5/SV/OV/LG/SELLER-12527517/ladies-32-e-500x500.jpg',
+            300)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Churidar" style="display: none;">
+                <button onclick="decreaseQuantity('Churidar', 300)">-</button>
+                <span id="quantity-Churidar">0</span>
+                <button onclick="increaseQuantity('Churidar', 300)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Tunic">
+             
+            <img src="https://mirchi-fashion-bucket.s3.ap-south-1.amazonaws.com/Kurti%20&%20Kurta%20Set/K9626B.jpg" alt="Tunic" width = "300" height="200"> 
+            <h3>Tunic</h3>
+            <p>₹629</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Tunic', 'https://mirchi-fashion-bucket.s3.ap-south-1.amazonaws.com/Kurti%20&%20Kurta%20Set/K9626B.jpg',
+            629)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Tunic" style="display: none;">
+                <button onclick="decreaseQuantity('Tunic', 629)">-</button>
+                <span id="quantity-Tunic">0</span>
+                <button onclick="increaseQuantity('Tunic', 629)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Maxi Dress">
+             
+            <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.only.in%2F299949401-cinnamon-stick&psig=AOvVaw03EZYnSCQYMygagL90boO0&ust=1729516575796000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPiS2b-FnYkDFQAAAAAdAAAAABAE" alt="Maxi Dress" width = "300" height="200"> 
+            <h3>Maxi Dress</h3>
+            <p>₹600</p>
+            <div class="size-controls">
+                <label for="size">Size:</label>
+                <select id="size">
+                    <option value="small">Small</option>
+                    <option value="medium">Medium</option>
+                    <option value="large">Large</option>
+                    <option value="XL">XL</option>
+                    <option value="XXL">XXL</option>
+                </select>
+            </div>
+            <button onclick="addToCart('Maxi Dress', 'https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.only.in%2F299949401-cinnamon-stick&psig=AOvVaw03EZYnSCQYMygagL90boO0&ust=1729516575796000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCPiS2b-FnYkDFQAAAAAdAAAAABAE',
+            600)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Maxi Dress" style="display: none;">
+                <button onclick="decreaseQuantity('Maxi Dress', 600)">-</button>
+                <span id="quantity-Maxi Dress">0</span>
+                <button onclick="increaseQuantity('Maxi Dress', 600)">+</button>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            let size = document.getElementById('size').value;
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

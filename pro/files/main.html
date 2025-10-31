@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSODP</title>
+    <link rel="stylesheet" href="main.css">
+    <style>
+        .badge {
+            font-size: 0.75em; /* Smaller font size */
+            background-color: red;
+            color: white;
+            border-radius: 50%;
+            padding: 3px 6px;
+            position: absolute;
+            top: 0;
+            right: 0;
+        }
+        /* Profile button styling */
+        .profile-button {
+            display: flex;
+            align-items: center;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+        .profile-button img {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+        }
+        /* Dropdown for profile info */
+        .profile-dropdown {
+            display: none;
+            position: absolute;
+            top: 60px;
+            right: 20px;
+            background-color: #fff;
+            color: #333;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            width: 200px;
+        }
+        .profile-dropdown p {
+            margin: 0;
+            padding: 5px 0;
+        }
+        .profile-dropdown p span {
+            font-weight: bold;
+        }
+        .profile-dropdown button {
+            margin-top: 10px;
+            background-color: #ff4d4d;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+        }
+        /* Cart button at the bottom-right */
+        .cart-button-container {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            align-items: center;
+        }
+        .cart-button {
+            text-decoration: none;
+            padding: 10px 15px;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 5px;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <h1>Explore MSODP</h1>
+
+    <!-- Order History Button -->
+    <div style="position: absolute; top: 20px; left: 20px;">
+        <a href="order-history.html" style="text-decoration: none; padding: 10px 15px; background-color: #4CAF50; color: white; border-radius: 5px;">Order History</a>
+    </div>
+
+    <!-- Profile Button -->
+    <div class="profile-button" id="profile-button">
+        <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="Profile Icon"> <!-- Profile Icon -->
+    </div>
+
+    <!-- Profile Dropdown with Login Info -->
+    <div class="profile-dropdown" id="profile-dropdown">
+        <p><span>Email:</span> <span id="profile-email">user@example.com</span></p>
+        <p><span>Mobile:</span> <span id="profile-mobile">1234567890</span></p>
+        <button id="logout-button">Logout</button>
+    </div>
+
+    <!-- Cart Button at Bottom-Right -->
+    <div class="cart-button-container">
+        <a href="cart.html" class="cart-button">
+            Cart
+        </a>
+        <span class="badge" id="cart-count">0</span> <!-- Badge for item count -->
+    </div>
+
+    <div class="menu-container" style="display: flex; justify-content: center; align-items: center;">
+        <div class="menu-item">
+            <img src="https://cdn.pixabay.com/photo/2022/08/01/07/59/vegetables-7357585_640.png" alt="Fruits" width="300" height="300">
+            <h3>Grocery</h3>
+            <a href="grocery.html" class="view-all">View All ➔</a>
+        </div>
+    </div>
+    
+    <div class="menu-container" style="display: flex; justify-content: center; align-items: center;">
+        <div class="menu-item">
+            <img src="https://img.freepik.com/premium-photo/collection-food-from-companys-website_908344-26875.jpg" alt="Vegetables" width="300" height="200">
+            <h3>Food</h3>
+            <a href="foood.html" class="view-all">View All ➔</a>
+        </div>
+    </div>
+    <div class="menu-container" style="display: flex; justify-content: center; align-items: center;">
+        <div class="menu-item">
+            <img src="https://st2.depositphotos.com/1389715/5407/i/450/depositphotos_54070855-stock-photo-brand-new-interior-of-cloth.jpg" alt="Dairy" width="300" height="1200">
+            <h3>Fashion</h3>
+            <a href="fashion.html" class="view-all">View All ➔</a>
+        </div>
+    </div>
+    <div class="menu-container" style="display: flex; justify-content: center; align-items: center;">
+        <div class="menu-item">
+            <img src="https://media.istockphoto.com/id/933154330/photo/variety-of-assortment-of-modern-cosmetics-store.jpg?s=612x612&w=0&k=20&c=p751Qiwjv_zRBzG56jrQgXQ5JUWS5HJ9M8Fk-CLPjBs=" alt="Bakery">
+            <h3>Beauty</h3>
+            <a href="beauty.html" class="view-all">View All ➔</a>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() { 
+            function updateCartCount() {
+                const cart = JSON.parse(localStorage.getItem('cart')) || [];
+                const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+                document.getElementById('cart-count').textContent = totalItems; 
+            }
+            updateCartCount();
+            const email = localStorage.getItem('email') || 'user@example.com';
+            const mobile = localStorage.getItem('mobile') || '1234567890';
+            document.getElementById('profile-email').textContent = email;
+            document.getElementById('profile-mobile').textContent = mobile;
+            document.getElementById('profile-button').addEventListener('click', function() {
+                const dropdown = document.getElementById('profile-dropdown');
+                dropdown.style.display = dropdown.style.display === 'block' ? 'none' : 'block';
+            });
+            window.addEventListener('click', function(e) {
+                const dropdown = document.getElementById('profile-dropdown');
+                const button = document.getElementById('profile-button');
+                if (!button.contains(e.target) && !dropdown.contains(e.target)) {
+                    dropdown.style.display = 'none';
+                }
+            });
+            document.getElementById('logout-button').addEventListener('click', function() {
+                localStorage.removeItem('email');
+                localStorage.removeItem('mobile');
+                localStorage.removeItem('password');
+                window.location.href = 'login.html';
+            });
+        });
+    </script>
+</body>
+</html>

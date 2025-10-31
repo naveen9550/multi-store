@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makeup</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>TURN YOUR FACE INTO SOMETHING</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Primer">
+             
+            <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSJ7BBzwGl4wAxHlQXYasOgOXt2Zc7KzyynYIWUZFI7ZbK1Z3EQRDlfnb7m-t-ye0fSxpE1S587ES5O1eG4ZpQ9mEVyvZ670o6GR9xIrPVHUG1LNMRSTvHcSA" alt="Primer" width = "300" height="200"> 
+            <h3>Lakme Blur Perfect Primer</h3>
+            <p>₹450</p>
+            <button onclick="addToCart('Primer', 'https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSJ7BBzwGl4wAxHlQXYasOgOXt2Zc7KzyynYIWUZFI7ZbK1Z3EQRDlfnb7m-t-ye0fSxpE1S587ES5O1eG4ZpQ9mEVyvZ670o6GR9xIrPVHUG1LNMRSTvHcSA',
+            450)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Primer" style="display: none;">
+                <button onclick="decreaseQuantity('Primer', 450)">-</button>
+                <span id="quantity-Primer">0</span>
+                <button onclick="increaseQuantity('Primer', 450)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Foundation">
+             
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQiPh2_nGq2KsdLtL3a1gY4BWPyqlxn21Fjilt9LCBz-l1LC3ypvydQYHAN2AIOSkuD4_uR0Fk6DBIF8mOl5BDEUWJqdGnRXbba4D6tspw9SbRAAoUj_oSuUA" alt="Foundation" width = "300" height="200"> 
+            <h3>Maybelline Fit Me Matte Poreless Foundation</h3>
+            <p>₹180</p>
+            <button onclick="addToCart('Foundation', 'https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQiPh2_nGq2KsdLtL3a1gY4BWPyqlxn21Fjilt9LCBz-l1LC3ypvydQYHAN2AIOSkuD4_uR0Fk6DBIF8mOl5BDEUWJqdGnRXbba4D6tspw9SbRAAoUj_oSuUA',
+            180)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Foundation" style="display: none;">
+                <button onclick="decreaseQuantity('Foundation', 180)">-</button>
+                <span id="quantity-Foundation">0</span>
+                <button onclick="increaseQuantity('Foundation', 180)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Concealer">
+             
+            <img src="https://insightcosmetics.in/cdn/shop/files/179e87de7646b969c14fbcfbf0b16669.jpg?v=1710237387" alt="Concealer" width = "300" height="200"> 
+            <h3>Insight Cosmetics HD Concealer</h3>
+            <p>₹230</p>
+            <button onclick="addToCart('Concealer', 'https://insightcosmetics.in/cdn/shop/files/179e87de7646b969c14fbcfbf0b16669.jpg?v=1710237387',
+            230)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Concealer" style="display: none;">
+                <button onclick="decreaseQuantity('Concealer', 230)">-</button>
+                <span id="quantity-Concealer">0</span>
+                <button onclick="increaseQuantity('Concealer', 230)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Eyebrow Gel">
+             
+            <img src="https://m.media-amazon.com/images/I/61He9tUc1oL.jpg" alt="Eyebrow Gel" width = "300" height="200"> 
+            <h3>NYX PROFESSIONAL MAKEUP The Brow Glue, Extreme Hold Eyebrow Gel - Clear</h3>
+            <p>₹900</p>
+            <button onclick="addToCart('Eyebrow Gel', 'https://m.media-amazon.com/images/I/61He9tUc1oL.jpg',
+            900)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Eyebrow Gel" style="display: none;">
+                <button onclick="decreaseQuantity('Eyebrow Gel', 900)">-</button>
+                <span id="quantity-Eyebrow Gel">0</span>
+                <button onclick="increaseQuantity('Eyebrow Gel', 900)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Shadow Palette">
+             
+            <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT2iLSRsHiG-ExeEOY7Rli0UpMKHHT-I3VzB34-iRuEs4BMiFQtGMHPpLIrtTrKCTZaQU5seUCAbdMx_Xx6bExr5kj53qOXNcM5s787tQI6x6aeHRb2tMNfmg&usqp=CAE" alt="Shadow Palette" width = "300" height="200"> 
+            <h3>Ucanbe Pretty All Set 86 Shade Makeup Palette(Eyeshadow)</h3>
+            <p>₹1600</p>
+            <button onclick="addToCart('Shadow Palette', 'https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT2iLSRsHiG-ExeEOY7Rli0UpMKHHT-I3VzB34-iRuEs4BMiFQtGMHPpLIrtTrKCTZaQU5seUCAbdMx_Xx6bExr5kj53qOXNcM5s787tQI6x6aeHRb2tMNfmg&usqp=CAE',
+            1600)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Shadow Palette" style="display: none;">
+                <button onclick="decreaseQuantity('Shadow Palette', 1600)">-</button>
+                <span id="quantity-Shadow Palette">0</span>
+                <button onclick="increaseQuantity('Shadow Palette', 1600)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Mascara">
+             
+            <img src="https://m.media-amazon.com/images/I/71MQo8pHmBL.jpg" alt="Mascara" width = "300" height="200"> 
+            <h3>Maybelline Sky High Washable Mascara Makeup</h3>
+            <p>₹700</p>
+            <button onclick="addToCart('Mascara', 'https://m.media-amazon.com/images/I/71MQo8pHmBL.jpg',
+            700)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Mascara" style="display: none;">
+                <button onclick="decreaseQuantity('Mascara', 700)">-</button>
+                <span id="quantity-Mascara">0</span>
+                <button onclick="increaseQuantity('Mascara', 700)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Eyeliner">
+             
+            <img src="https://images-cdn.ubuy.co.in/633aedaebf94af38487552f6-15-colors-eyeliner-pen-set-eye-shadow.jpg" alt="Eyeliner" width = "300" height="200"> 
+            <h3>15pcs Eye Makeup Set: Colorful Eyeliner Pen, Eye India</h3>
+            <p>₹5000</p>
+            <button onclick="addToCart('Eyeliner', 'https://images-cdn.ubuy.co.in/633aedaebf94af38487552f6-15-colors-eyeliner-pen-set-eye-shadow.jpg',
+            5000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Eyeliner" style="display: none;">
+                <button onclick="decreaseQuantity('Eyeliner', 5000)">-</button>
+                <span id="quantity-Eyeliner">0</span>
+                <button onclick="increaseQuantity('Eyeliner', 5000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Bronzer">
+             
+            <img src="https://m.media-amazon.com/images/I/61JoqvGf7FL.jpg" alt="Bronzer" width = "300" height="200"> 
+            <h3>Nyx Professional Makeup Matte Body Bronzer, Medium, 9.5g</h3>
+            <p>₹3300</p>
+            <button onclick="addToCart('Bronzer', 'https://m.media-amazon.com/images/I/61JoqvGf7FL.jpg',
+            3300)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Bronzer" style="display: none;">
+                <button onclick="decreaseQuantity('Bronzer', 3300)">-</button>
+                <span id="quantity-Bronzer">0</span>
+                <button onclick="increaseQuantity('Bronzer', 3300)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Highlighter">
+             
+            <img src="https://m.media-amazon.com/images/I/91k-S3kHPyL._AC_UF1000,1000_QL80_.jpg" alt="Highlighter" width = "300" height="200"> 
+            <h3>Colors Queen Glam Highlighter for Face Makeup - (01)12g</h3>
+            <p>₹230</p>
+            <button onclick="addToCart('Highlighter', 'https://m.media-amazon.com/images/I/91k-S3kHPyL._AC_UF1000,1000_QL80_.jpg',
+            230)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Highlighter" style="display: none;">
+                <button onclick="decreaseQuantity('Highlighter', 230)">-</button>
+                <span id="quantity-Highlighter">0</span>
+                <button onclick="increaseQuantity('Highlighter', 230)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Lipstick">
+             
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAygzudnagc3jqUJtZlonVP6P9ST9C0VBNDg&s" alt="Lipstick" width = "300" height="200"> 
+            <h3>M·A·CXIMAL SILKY MATTE LIPSTICK</h3>
+            <p>₹500</p>
+            <button onclick="addToCart('Lipstick', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAygzudnagc3jqUJtZlonVP6P9ST9C0VBNDg&s',
+            500)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Lipstick" style="display: none;">
+                <button onclick="decreaseQuantity('Lipstick', 500)">-</button>
+                <span id="quantity-Lipstick">0</span>
+                <button onclick="increaseQuantity('Lipstick', 500)">+</button>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

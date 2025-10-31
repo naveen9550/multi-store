@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women fragrance</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>MAKE YOUR PARTNER TO ENJOY TOUR SCENT</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Gucci">
+             
+            <img src="https://m.media-amazon.com/images/I/41cPkeCP2dL.jpg" alt="Gucci" width = "300" height="200"> 
+            <h3>Gucci Bamboo Eau De Parfum Spray for Women</h3>
+            <p>₹10,999 (2pc)</p>
+            <button onclick="addToCart('Gucci', 'https://m.media-amazon.com/images/I/41cPkeCP2dL.jpg',
+            10,999)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Gucci" style="display: none;">
+                <button onclick="decreaseQuantity('Gucci', 10,999)">-</button>
+                <span id="quantity-Gucci">0</span>
+                <button onclick="increaseQuantity('Gucci', 10,999)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="hanel No 5">
+             
+            <img src="https://m.media-amazon.com/images/I/41tEJylR89L.jpg" alt="hanel No 5" width = "300" height="200"> 
+            <h3>Chanel No 5 for Women</h3>
+            <p>₹11,999</p>
+            <button onclick="addToCart('hanel No 5', 'https://m.media-amazon.com/images/I/41tEJylR89L.jpg',
+            11,999)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-hanel No 5" style="display: none;">
+                <button onclick="decreaseQuantity('hanel No 5', 11,999)">-</button>
+                <span id="quantity-hanel No 5">0</span>
+                <button onclick="increaseQuantity('hanel No 5', 11,999)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Ajmal Sacred Love">
+             
+            <img src="https://m.media-amazon.com/images/I/61iHUZZloCL._AC_UF350,350_QL80_.jpg" alt="Ajmal Sacred Love" width = "300" height="200"> 
+            <h3>Ajmal Sacred Love EDP Floral Perfume for Women, 50 ml</h3>
+            <p>₹1198</p>
+            <button onclick="addToCart('Ajmal Sacred Love', 'https://m.media-amazon.com/images/I/61iHUZZloCL._AC_UF350,350_QL80_.jpg',
+            1198)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Ajmal Sacred Love" style="display: none;">
+                <button onclick="decreaseQuantity('Ajmal Sacred Love', 1198)">-</button>
+                <span id="quantity-Ajmal Sacred Love">0</span>
+                <button onclick="increaseQuantity('Ajmal Sacred Love', 1198)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Forest Essentials Nargis">
+             
+            <img src="https://cdn.forestessentialsindia.com/pub/media/catalog/product/8/9/8959.jpg" alt="Forest Essentials Nargis" width = "300" height="200"> 
+            <h3>Body Mist Nargis</h3>
+            <p>₹3150</p>
+            <button onclick="addToCart('Forest Essentials Nargis', 'https://cdn.forestessentialsindia.com/pub/media/catalog/product/8/9/8959.jpg',
+            3150)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Forest Essentials Nargis" style="display: none;">
+                <button onclick="decreaseQuantity('Forest Essentials Nargis', 3150)">-</button>
+                <span id="quantity-Forest Essentials Nargis">0</span>
+                <button onclick="increaseQuantity('Forest Essentials Nargis', 3150)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Iba Halal Care Jannat">
+             
+            <img src="https://m.media-amazon.com/images/I/91cAzmipG7L.jpg" alt="Iba Halal Care Jannat" width = "300" height="200"> 
+            <h3>Iba Halal Care Attar Spray Jannat, 150ml</h3>
+            <p>₹299</p>
+            <button onclick="addToCart('Iba Halal Care Jannat', 'https://m.media-amazon.com/images/I/91cAzmipG7L.jpg',
+            299)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Iba Halal Care Jannat" style="display: none;">
+                <button onclick="decreaseQuantity('Iba Halal Care Jannat', 299)">-</button>
+                <span id="quantity-Iba Halal Care Jannat">0</span>
+                <button onclick="increaseQuantity('Iba Halal Care Jannat', 299)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Isak Fragrances Oud Timeless Sillage">
+             
+            <img src="https://m.media-amazon.com/images/I/518ctNu8OeL._AC_UF1000,1000_QL80_.jpg" alt="Isak Fragrances Oud Timeless Sillage" width = "300" height="200"> 
+            <h3>Isak Fragrances Oud Timeless Sillage</h3>
+            <p>₹1496</p>
+            <button onclick="addToCart('Isak Fragrances Oud Timeless Sillage', 'https://m.media-amazon.com/images/I/518ctNu8OeL._AC_UF1000,1000_QL80_.jpg',
+            1496)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Isak Fragrances Oud Timeless Sillage" style="display: none;">
+                <button onclick="decreaseQuantity('Isak Fragrances Oud Timeless Sillage', 1496)">-</button>
+                <span id="quantity-Isak Fragrances Oud Timeless Sillage">0</span>
+                <button onclick="increaseQuantity('Isak Fragrances Oud Timeless Sillage', 1496)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Naso Profumi Shiraz">
+             
+            <img src="https://www.scentsplit.com/cdn/shop/files/1952-Perfume-Cologne-Shiraz-Parfums-sample-decants-SCENTSPLIT_2048x.jpg?v=1691043257" alt="" width = "300" height="200"> 
+            <h3>Naso Profumi Shiraz</h3>
+            <p>₹3000</p>
+            <button onclick="addToCart('Naso Profumi Shiraz', 'https://www.scentsplit.com/cdn/shop/files/1952-Perfume-Cologne-Shiraz-Parfums-sample-decants-SCENTSPLIT_2048x.jpg?v=1691043257',
+            3000)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Naso Profumi Shiraz" style="display: none;">
+                <button onclick="decreaseQuantity('Naso Profumi Shiraz', 3000)">-</button>
+                <span id="quantity-Naso Profumi Shiraz">0</span>
+                <button onclick="increaseQuantity('Naso Profumi Shiraz', 3000)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="All Good Scents Miss Diva Star">
+             
+            <img src="https://m.media-amazon.com/images/I/61+bmqQqryL.jpg" alt="All Good Scents Miss Diva Star" width = "300" height="200"> 
+            <h3>All Good Scents Miss Diva Fashionista Body Mist for Women - Sweet Body Spray for Women, 150 ml</h3>
+            <p>₹500</p>
+            <button onclick="addToCart('All Good Scents Miss Diva Star', 'https://m.media-amazon.com/images/I/61+bmqQqryL.jpg',
+            500)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-All Good Scents Miss Diva Star" style="display: none;">
+                <button onclick="decreaseQuantity('All Good Scents Miss Diva Star', 500)">-</button>
+                <span id="quantity-All Good Scents Miss Diva Star">0</span>
+                <button onclick="increaseQuantity('All Good Scents Miss Diva Star', 500)">+</button>
+            </div>
+        </div>
+
+        <div class="item" data-name="Al Haramain Amber Oud Gold Edition">
+             
+            <img src="https://images-cdn.ubuy.co.in/668ce3805f097c1e454a222f-al-haramain-amber-oud-unisex-edp-spray.jpg" alt="Al Haramain Amber Oud Gold Edition" width = "300" height="200"> 
+            <h3>Al Haramain Amber Oud Gold Edition Unisex EDP Spray 4 oz</h3>
+            <p>₹7659</p>
+            <button onclick="addToCart('Al Haramain Amber Oud Gold Edition', 'https://images-cdn.ubuy.co.in/668ce3805f097c1e454a222f-al-haramain-amber-oud-unisex-edp-spray.jpg',
+            7659)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Al Haramain Amber Oud Gold Edition" style="display: none;">
+                <button onclick="decreaseQuantity('Al Haramain Amber Oud Gold Edition', 7659)">-</button>
+                <span id="quantity-Al Haramain Amber Oud Gold Edition">0</span>
+                <button onclick="increaseQuantity('Al Haramain Amber Oud Gold Edition', 7659)">+</button>
+            </div>
+        </div>
+     </div>
+    </section>
+
+    <div class="bottom-nav">
+        <div class="nav-button" onclick="goHome()">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+         
+        <div class="nav-button" onclick="viewCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.forEach(item => {
+                document.getElementById('quantity-' + item.name).textContent = item.quantity;
+                document.getElementById('image-' + name).src = imageUrl;
+                document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+                document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+            });
+        });
+
+        function addToCart(name,imageUrl, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name,imageUrl, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+            document.getElementById('quantity-controls-' + name).style.display = 'flex';
+            document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+        }
+
+        function increaseQuantity(name, price) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        }
+
+        function decreaseQuantity(name) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity--;
+                if (item.quantity <= 0) {
+                    const index = cart.indexOf(item);
+                    cart.splice(index, 1);
+                    document.getElementById('quantity-controls-' + name).style.display = 'none';
+                    document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+                }
+            }
+            localStorage.setItem('cart', JSON.stringify(cart));
+            const quantityElement = document.getElementById('quantity-' + name);
+            quantityElement.textContent = item ? item.quantity : 0;
+        }
+
+        function searchItems() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            items.forEach(item => {
+                const text = item.dataset.name.toLowerCase();
+                item.style.display = text.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function goHome() {
+            window.location.href = 'main.html';
+        }
+
+         
+        function viewCart() {
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

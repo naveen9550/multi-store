@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masala</title>
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+     
+    <div class="navbar">
+        <h1>EXPLORE Masala PRODUCTS</h1>
+        <input type="text" id="search-bar" placeholder="Search..." oninput="searchItems()">
+    </div>
+     
+
+    <section class="items">
+    <div class="items-container" id="items-container">
+
+        <div class="item" data-name="Garam Masala">
+             
+            <img src="https://m.media-amazon.com/images/I/812mo1aHIDL.jpg" alt="Garam Masala" width = "300" height="200"> 
+            <h3>Garam Masala</h3>
+            <h3>100g</h3>
+            <p>₹85</p>
+            <button onclick="addToCart('Garam Masala', 'https://m.media-amazon.com/images/I/812mo1aHIDL.jpg',
+            85)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Garam Masala" style="display: none;">
+                <button onclick="decreaseQuantity('Garam Masala', 85)">-</button>
+                <span id="quantity-Garam Masala">0</span>
+                <button onclick="increaseQuantity('Garam Masala', 85)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Corriander Powder">
+             
+            <img src="https://m.media-amazon.com/images/I/819BvdxOttL.jpg" alt="Corriander Powder" width = "300" height="200"> 
+            <h3>Corriander Powder</h3>
+            <h3>100g</h3>
+            <p>₹35</p>
+            <button onclick="addToCart('Corriander Powder', 'https://m.media-amazon.com/images/I/819BvdxOttL.jpg',
+            35)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Corriander Powder" style="display: none;">
+                <button onclick="decreaseQuantity('Corriander Powder', 35)">-</button>
+                <span id="quantity-Corriander Powder">0</span>
+                <button onclick="increaseQuantity('Corriander Powder', 35)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Turmeric Powder">
+             
+            <img src="https://kumaribasket.com/wp-content/uploads/2020/09/Turmeric-powder-Aachi-Masala3.jpg" alt="Turmeric Powder" width = "300" height="200"> 
+            <h3>Turmeric Powder</h3>
+            <h3>500g</h3>
+            <p>₹70</p>
+            <button onclick="addToCart('Turmeric Powder', 'https://kumaribasket.com/wp-content/uploads/2020/09/Turmeric-powder-Aachi-Masala3.jpg',
+            70)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Turmeric Powder" style="display: none;">
+                <button onclick="decreaseQuantity('Turmeric Powder', 70)">-</button>
+                <span id="quantity-Turmeric Powder">0</span>
+                <button onclick="increaseQuantity('Turmeric Powder', 70)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Chicken Masala">
+             
+            <img src="https://aachifoods.com/cdn/shop/files/aachi-Chicken-Masala.webp?v=1726835048" alt="Chicken Masala" width = "300" height="200"> 
+            <h3>Chicken Masala</h3>
+            <h3>500g</h3>
+            <p>₹50</p>
+            <button onclick="addToCart('Chicken Masala', 'https://aachifoods.com/cdn/shop/files/aachi-Chicken-Masala.webp?v=1726835048',
+            50)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Chicken Masala" style="display: none;">
+                <button onclick="decreaseQuantity('Chicken Masala', 50)">-</button>
+                <span id="quantity-Chicken Masala">0</span>
+                <button onclick="increaseQuantity('Chicken Masala', 50)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Egg Masala">
+             
+            <img src="https://priyafoods.com/cdn/shop/files/EGGMASALA_1.jpg?v=1707214943" alt="Egg Masala" width = "300" height="200"> 
+            <h3>Egg Masala</h3>
+            <h3>50g</h3>
+            <p>₹40</p>
+            <button onclick="addToCart('Egg Masala', 'https://priyafoods.com/cdn/shop/files/EGGMASALA_1.jpg?v=1707214943',
+            40)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Egg Masala" style="display: none;">
+                <button onclick="decreaseQuantity('Egg Masala', 40)">-</button>
+                <span id="quantity-Egg Masala">0</span>
+                <button onclick="increaseQuantity('Egg Masala', 40)">+</button>
+            </div>
+        </div>
+        <div class="item" data-name="Sambar Masala">
+             
+            <img src="https://m.media-amazon.com/images/I/91EzH2w6kdL.jpg" alt="Sambar Masala" width = "300" height="200"> 
+            <h3>Sambar Masala</h3>
+            <h3>100g</h3>
+            <p>₹50</p>
+            <button onclick="addToCart('Sambar Masala', 'https://m.media-amazon.com/images/I/91EzH2w6kdL.jpg',
+            50)">Add to Cart</button>
+            <div class="quantity-controls" id="quantity-controls-Sambar Masala" style="display: none;">
+                <button onclick="decreaseQuantity('Sambar Masala', 50)">-</button>
+                <span id="quantity-Sambar Masala">0</span>
+                <button onclick="increaseQuantity('Sambar Masala', 50)">+</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="bottom-nav">
+    <div class="nav-button" onclick="goHome()">
+        <i class="fas fa-home"></i>
+        <span>Home</span>
+    </div>
+     
+    <div class="nav-button" onclick="viewCart()">
+        <i class="fas fa-shopping-cart"></i>
+        <span>Cart</span>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const cart = JSON.parse(localStorage.getItem('cart')) || [];
+        cart.forEach(item => {
+            document.getElementById('quantity-' + item.name).textContent = item.quantity;
+            document.getElementById('image-' + name).src = imageUrl;
+            document.getElementById('quantity-controls-' + item.name).style.display = 'flex';
+            document.querySelector('[data-name="' + item.name + '"] button').style.display = 'none';
+        });
+    });
+
+    function addToCart(name,imageUrl, price) {
+        const cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const item = cart.find(item => item.name === name);
+        if (item) {
+            item.quantity++;
+        } else {
+            cart.push({ name,imageUrl, price, quantity: 1 });
+        }
+        localStorage.setItem('cart', JSON.stringify(cart));
+        document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+        document.getElementById('quantity-controls-' + name).style.display = 'flex';
+        document.querySelector('[data-name="' + name + '"] button').style.display = 'none';
+    }
+
+    function increaseQuantity(name, price) {
+        const cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const item = cart.find(item => item.name === name);
+        if (item) {
+            item.quantity++;
+        } else {
+            cart.push({ name, price, quantity: 1 });
+        }
+        localStorage.setItem('cart', JSON.stringify(cart));
+        document.getElementById('quantity-' + name).textContent = cart.find(item => item.name === name).quantity;
+    }
+
+    function decreaseQuantity(name) {
+        const cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const item = cart.find(item => item.name === name);
+        if (item) {
+            item.quantity--;
+            if (item.quantity <= 0) {
+                const index = cart.indexOf(item);
+                cart.splice(index, 1);
+                document.getElementById('quantity-controls-' + name).style.display = 'none';
+                document.querySelector('[data-name="' + name + '"] button').style.display = 'inline-block';
+            }
+        }
+        localStorage.setItem('cart', JSON.stringify(cart));
+        const quantityElement = document.getElementById('quantity-' + name);
+        quantityElement.textContent = item ? item.quantity : 0;
+    }
+
+    function searchItems() {
+        const query = document.getElementById('search-bar').value.toLowerCase();
+        const items = document.querySelectorAll('.item');
+        items.forEach(item => {
+            const text = item.dataset.name.toLowerCase();
+            item.style.display = text.includes(query) ? 'block' : 'none';
+        });
+    }
+
+    function goHome() {
+        window.location.href = 'main.html';
+    }
+
+     
+    function viewCart() {
+        window.location.href = 'cart.html';
+    }
+</script>
+</body>
+</html>
